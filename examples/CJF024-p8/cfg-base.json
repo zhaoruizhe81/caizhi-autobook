@@ -1,0 +1,13 @@
+{
+  "userTaskId": "1XX****XXXX43796480",
+  "targetPeriod": "3",
+  "scoreMatch": "世超",
+  "sbsz": ["3200010012", "3200010016", "3200010014", "3200020003", "3200020007"],
+  "cursor": {
+    "classId": "<CLASS_ID_135>",
+    "classTaskId": "1XX****XXXX43796480",
+    "cxzId": "10964511XX****XXXX8",
+    "caseId": "1095678397122846720",
+    "userId": "<USER_ID_D>"
+  }
+}

@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+account.json
+account*.bak
+*auth*.json
+accounts*.txt

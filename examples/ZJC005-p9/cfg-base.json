@@ -1,0 +1,30 @@
+{
+ "cursor": {
+  "classId": "<CLASS_ID_246>",
+  "classTaskId": "1XX****XXXX93351680",
+  "cxzId": "1096449669419212800",
+  "caseId": "1095672745654722560",
+  "userId": "<USER_ID_E>"
+ },
+ "userTaskId": "1XX****XXXX93351680",
+ "classTaskId": "1XX****XXXX93351680",
+ "schoolId": "<SCHOOL_ID>",
+ "classId": "<CLASS_ID_246>",
+ "userId": "<USER_ID_E>",
+ "targetPeriod": "3",
+ "scoreMatch": "优协",
+ "note": "每步 cfg = 本 base + stepNo(实读 sort) + 步骤专属键；全套在 /tmp/cz/zjc005p9/*.json（55 个，由 p8 批量 sed 五件套生成）",
+ "stepSpecific": {
+  "s6_subjects_21条截尾": "附件《新增明细科目.xlsx》22 行删序列5全空行得 21 条，每条截到最后非空段",
+  "s8_vat": "简易计税方法-3%征收率的货物及加工修理修配劳务（s5 税种鉴定全称实锚）",
+  "s9_stamp": "买卖合同",
+  "s12_bank": "民生银行 / abbr 民生银行005（附件《新增银行账户.xlsx》实锚）",
+  "s15_targetPay": "银行-民生银行005",
+  "s16_targetName": "马征霞",
+  "s17_pct": 90,
+  "s18_数电票全套": "fplx 增值税专用发票 / fpdm 3200204160 / fphm 30524251 / ywlx 固定资产 / dj 7800 / slv 0.13 / seller ZJC005-供应商 / asset 电子设备-电脑 yz7800 36月 残值0 560208",
+  "s19": "电脑 / 30524251 / 电子设备 / czl 0 / 管理费用_折旧费 / expect yz 8814（linked=true）",
+  "s26_sbsz": "5 张小规模 ['3200010012','3200010016','3200010014','3200020003','3200020007'] + bankYe 538893.91",
+  "s90_scoreMatch": "优协（+燕山三参 schoolId <SCHOOL_ID> / classId <CLASS_ID_246> / userId <USER_ID_E>）"
+ }
+}

@@ -1,0 +1,9062 @@
+{
+ "source": "old-api.min.js",
+ "total": 261,
+ "methods": [
+  {
+   "name": "getAllZtkmHisAndBzInfo",
+   "verb": "POST",
+   "controller": "zhangMuHis",
+   "fn": "queryMxzKm",
+   "argCount": 10,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o",
+    "i",
+    "s",
+    "l",
+    "a",
+    "c",
+    "u"
+   ],
+   "fields": [
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "startKjnd",
+     "fromArg": null,
+     "argName": "null"
+    },
+    {
+     "key": "l",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "startKjqj",
+     "fromArg": null,
+     "argName": "null"
+    },
+    {
+     "key": "a",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "endKjnd",
+     "fromArg": null,
+     "argName": "null"
+    },
+    {
+     "key": "c",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "endKjqj",
+     "fromArg": null,
+     "argName": "null"
+    },
+    {
+     "key": "u",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    }
+   ]
+  },
+  {
+   "name": "addAllZtkm2Cwcsh",
+   "verb": "POST",
+   "controller": "cwcsh",
+   "fn": "addCwcshFirstLevelKm",
+   "argCount": 4,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o"
+   ],
+   "fields": [
+    {
+     "key": "id",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    }
+   ]
+  },
+  {
+   "name": "addCwcshFirstLevelKm",
+   "verb": "GET",
+   "controller": "cwcsh",
+   "fn": "addCwcshFirstLevelKm",
+   "argCount": 6,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o",
+    "i",
+    "s"
+   ],
+   "fields": [
+    {
+     "key": "id",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    }
+   ]
+  },
+  {
+   "name": "addCwcshFirstLevelKm",
+   "verb": "POST",
+   "controller": "cwcsh",
+   "fn": "addCwcshFirstLevelKm",
+   "argCount": 6,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o",
+    "i",
+    "s"
+   ],
+   "fields": [
+    {
+     "key": "id",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    }
+   ]
+  },
+  {
+   "name": "addImportData2MacthOkData",
+   "verb": "GET",
+   "controller": "cwcsh",
+   "fn": "useThirdCwcshKm",
+   "argCount": 5,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o",
+    "i"
+   ],
+   "fields": [
+    {
+     "key": "id",
+     "fromArg": null,
+     "argName": "s"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "reciveId",
+     "fromArg": null,
+     "argName": "l"
+    },
+    {
+     "key": "firstLevelFlag",
+     "fromArg": null,
+     "argName": "a"
+    }
+   ]
+  },
+  {
+   "name": "addImportData2MacthOkData",
+   "verb": "POST",
+   "controller": "cwcsh",
+   "fn": "useThirdCwcshKm",
+   "argCount": 8,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o",
+    "i",
+    "s",
+    "l",
+    "a"
+   ],
+   "fields": [
+    {
+     "key": "id",
+     "fromArg": 5,
+     "argName": "s"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "reciveId",
+     "fromArg": 6,
+     "argName": "l"
+    },
+    {
+     "key": "firstLevelFlag",
+     "fromArg": 7,
+     "argName": "a"
+    }
+   ]
+  },
+  {
+   "name": "checkHasJz",
+   "verb": "POST",
+   "controller": "ztQjzt",
+   "fn": "checkHasJz",
+   "argCount": 3,
+   "args": [
+    "t",
+    "n",
+    "r"
+   ],
+   "fields": [
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    }
+   ]
+  },
+  {
+   "name": "checkJzOrQdData",
+   "verb": "POST",
+   "controller": "ztQjzt",
+   "fn": "checkHasJz",
+   "argCount": 3,
+   "args": [
+    "t",
+    "n",
+    "r"
+   ],
+   "fields": [
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    }
+   ]
+  },
+  {
+   "name": "cleanCwcshImportData",
+   "verb": "GET",
+   "controller": "cwcsh",
+   "fn": "reinit",
+   "argCount": 1,
+   "args": [
+    "t"
+   ],
+   "fields": [
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    }
+   ]
+  },
+  {
+   "name": "cleanCwcshImportData",
+   "verb": "POST",
+   "controller": "cwcsh",
+   "fn": "reinit",
+   "argCount": 1,
+   "args": [
+    "t"
+   ],
+   "fields": [
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    }
+   ]
+  },
+  {
+   "name": "confirmLspzData",
+   "verb": "POST",
+   "controller": "cwcsh",
+   "fn": "confirmMatchZtkmData",
+   "argCount": 1,
+   "args": [
+    "t"
+   ],
+   "fields": [
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    }
+   ]
+  },
+  {
+   "name": "confirmMatchZtkmData",
+   "verb": "GET",
+   "controller": "cwcsh",
+   "fn": "confirmMatchZtkmData",
+   "argCount": 3,
+   "args": [
+    "t",
+    "n",
+    "r"
+   ],
+   "fields": [
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    }
+   ]
+  },
+  {
+   "name": "confirmMatchZtkmData",
+   "verb": "POST",
+   "controller": "cwcsh",
+   "fn": "confirmMatchZtkmData",
+   "argCount": 3,
+   "args": [
+    "t",
+    "n",
+    "r"
+   ],
+   "fields": [
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    }
+   ]
+  },
+  {
+   "name": "updateMatchStatus",
+   "verb": "POST",
+   "controller": "voucherHis",
+   "fn": "deleteHisPz",
+   "argCount": 1,
+   "args": [
+    "t"
+   ],
+   "fields": [
+    {
+     "key": "hisPzIds",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "ztdm",
+     "fromArg": null,
+     "argName": "n"
+    }
+   ]
+  },
+  {
+   "name": "test1",
+   "verb": "GET",
+   "controller": "voucherHis",
+   "fn": "deleteHisPz",
+   "argCount": 0,
+   "args": [],
+   "fields": [
+    {
+     "key": "hisPzIds",
+     "fromArg": null,
+     "argName": "t"
+    },
+    {
+     "key": "ztdm",
+     "fromArg": null,
+     "argName": "n"
+    }
+   ]
+  },
+  {
+   "name": "test1",
+   "verb": "POST",
+   "controller": "voucherHis",
+   "fn": "deleteHisPz",
+   "argCount": 0,
+   "args": [],
+   "fields": [
+    {
+     "key": "hisPzIds",
+     "fromArg": null,
+     "argName": "t"
+    },
+    {
+     "key": "ztdm",
+     "fromArg": null,
+     "argName": "n"
+    }
+   ]
+  },
+  {
+   "name": "deleteLsPz",
+   "verb": "POST",
+   "controller": "voucherHis",
+   "fn": "deleteHisPz",
+   "argCount": 2,
+   "args": [
+    "t",
+    "n"
+   ],
+   "fields": [
+    {
+     "key": "hisPzIds",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "ztdm",
+     "fromArg": 1,
+     "argName": "n"
+    }
+   ]
+  },
+  {
+   "name": "deleteMatchOkData",
+   "verb": "GET",
+   "controller": "cwcsh",
+   "fn": "deleteMatchOkData",
+   "argCount": 4,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o"
+   ],
+   "fields": [
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "id",
+     "fromArg": null,
+     "argName": "i"
+    }
+   ]
+  },
+  {
+   "name": "deleteMatchOkData",
+   "verb": "POST",
+   "controller": "cwcsh",
+   "fn": "deleteMatchOkData",
+   "argCount": 5,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o",
+    "i"
+   ],
+   "fields": [
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "id",
+     "fromArg": 4,
+     "argName": "i"
+    }
+   ]
+  },
+  {
+   "name": "doCustomReadExcel",
+   "verb": "POST",
+   "controller": "cwcsh",
+   "fn": "doCwcshData",
+   "argCount": 15,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o",
+    "i",
+    "s",
+    "l",
+    "a",
+    "c",
+    "u",
+    "f",
+    "m",
+    "j",
+    "z",
+    "p"
+   ],
+   "fields": [
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "dataKey",
+     "fromArg": 1,
+     "argName": "n"
+    }
+   ]
+  },
+  {
+   "name": "doCwcshData",
+   "verb": "POST",
+   "controller": "cwcsh",
+   "fn": "doCwcshData",
+   "argCount": 2,
+   "args": [
+    "t",
+    "n"
+   ],
+   "fields": [
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "dataKey",
+     "fromArg": 1,
+     "argName": "n"
+    }
+   ]
+  },
+  {
+   "name": "doCwcshKmSetting",
+   "verb": "GET",
+   "controller": "cwcsh",
+   "fn": "useThirdCwcshKm",
+   "argCount": 0,
+   "args": [],
+   "fields": [
+    {
+     "key": "id",
+     "fromArg": null,
+     "argName": "s"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": null,
+     "argName": "n"
+    },
+    {
+     "key": "ztdm",
+     "fromArg": null,
+     "argName": "t"
+    },
+    {
+     "key": "reciveId",
+     "fromArg": null,
+     "argName": "l"
+    }
+   ]
+  },
+  {
+   "name": "doCwcshKmSetting",
+   "verb": "POST",
+   "controller": "cwcsh",
+   "fn": "useThirdCwcshKm",
+   "argCount": 7,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o",
+    "i",
+    "s",
+    "l"
+   ],
+   "fields": [
+    {
+     "key": "id",
+     "fromArg": 5,
+     "argName": "s"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "reciveId",
+     "fromArg": 6,
+     "argName": "l"
+    }
+   ]
+  },
+  {
+   "name": "getCwcshFirstKmNotExistsInZtkmList",
+   "verb": "POST",
+   "controller": "ztkmWbqy",
+   "fn": "selectWbqy",
+   "argCount": 1,
+   "args": [
+    "t"
+   ],
+   "fields": [
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": null,
+     "argName": "n"
+    }
+   ]
+  },
+  {
+   "name": "getCwcshImportWbList",
+   "verb": "GET",
+   "controller": "ztkmWbqy",
+   "fn": "selectWbqy",
+   "argCount": 2,
+   "args": [
+    "t",
+    "n"
+   ],
+   "fields": [
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    }
+   ]
+  },
+  {
+   "name": "getCwcshImportWbList",
+   "verb": "POST",
+   "controller": "ztkmWbqy",
+   "fn": "selectWbqy",
+   "argCount": 2,
+   "args": [
+    "t",
+    "n"
+   ],
+   "fields": [
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    }
+   ]
+  },
+  {
+   "name": "getEnableAsFatherZtkmList",
+   "verb": "POST",
+   "controller": "cwcsh",
+   "fn": "selectEnableAsFatherZtkmList",
+   "argCount": 4,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o"
+   ],
+   "fields": [
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "id",
+     "fromArg": 3,
+     "argName": "o"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    }
+   ]
+  },
+  {
+   "name": "getZtkmHisCurrentMap",
+   "verb": "POST",
+   "controller": "cwcsh",
+   "fn": "ignoreMatch",
+   "argCount": 1,
+   "args": [
+    "t"
+   ],
+   "fields": [
+    {
+     "key": "id",
+     "fromArg": null,
+     "argName": "i"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": null,
+     "argName": "s"
+    },
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "ztkmId",
+     "fromArg": null,
+     "argName": "r"
+    },
+    {
+     "key": "matchStatus",
+     "fromArg": null,
+     "argName": "o"
+    }
+   ]
+  },
+  {
+   "name": "ignoreMatch",
+   "verb": "GET",
+   "controller": "cwcsh",
+   "fn": "ignoreMatch",
+   "argCount": 2,
+   "args": [
+    "t",
+    "n"
+   ],
+   "fields": [
+    {
+     "key": "id",
+     "fromArg": null,
+     "argName": "i"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": null,
+     "argName": "s"
+    },
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "ztkmId",
+     "fromArg": null,
+     "argName": "r"
+    },
+    {
+     "key": "matchStatus",
+     "fromArg": null,
+     "argName": "o"
+    }
+   ]
+  },
+  {
+   "name": "ignoreMatch",
+   "verb": "POST",
+   "controller": "cwcsh",
+   "fn": "ignoreMatch",
+   "argCount": 6,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o",
+    "i",
+    "s"
+   ],
+   "fields": [
+    {
+     "key": "id",
+     "fromArg": 4,
+     "argName": "i"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 5,
+     "argName": "s"
+    },
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "ztkmId",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "matchStatus",
+     "fromArg": 3,
+     "argName": "o"
+    }
+   ]
+  },
+  {
+   "name": "queryHykmList",
+   "verb": "POST",
+   "controller": "cwcsh",
+   "fn": "queryMatchOkData",
+   "argCount": 1,
+   "args": [
+    "t"
+   ],
+   "fields": [
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": null,
+     "argName": "n"
+    }
+   ]
+  },
+  {
+   "name": "queryMatchOkData",
+   "verb": "GET",
+   "controller": "cwcsh",
+   "fn": "queryMatchOkData",
+   "argCount": 2,
+   "args": [
+    "t",
+    "n"
+   ],
+   "fields": [
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    }
+   ]
+  },
+  {
+   "name": "queryMatchOkData",
+   "verb": "POST",
+   "controller": "cwcsh",
+   "fn": "queryMatchOkData",
+   "argCount": 2,
+   "args": [
+    "t",
+    "n"
+   ],
+   "fields": [
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    }
+   ]
+  },
+  {
+   "name": "queryQyCwcshZt",
+   "verb": "GET",
+   "controller": "cwcsh",
+   "fn": "selectCwcshStatus",
+   "argCount": 2,
+   "args": [
+    "t",
+    "n"
+   ],
+   "fields": [
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    }
+   ]
+  },
+  {
+   "name": "queryQyCwcshZt",
+   "verb": "POST",
+   "controller": "cwcsh",
+   "fn": "selectCwcshStatus",
+   "argCount": 2,
+   "args": [
+    "t",
+    "n"
+   ],
+   "fields": [
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    }
+   ]
+  },
+  {
+   "name": "selectTempLspzList",
+   "verb": "POST",
+   "controller": "cwcsh",
+   "fn": "updateCwcshStatus",
+   "argCount": 1,
+   "args": [
+    "t"
+   ],
+   "fields": [
+    {
+     "key": "zt",
+     "fromArg": null,
+     "argName": "n"
+    },
+    {
+     "key": "ztdm",
+     "fromArg": null,
+     "argName": "o"
+    }
+   ]
+  },
+  {
+   "name": "updateQyCwcshZt",
+   "verb": "GET",
+   "controller": "cwcsh",
+   "fn": "updateCwcshStatus",
+   "argCount": 3,
+   "args": [
+    "t",
+    "n",
+    "r"
+   ],
+   "fields": [
+    {
+     "key": "zt",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "ztdm",
+     "fromArg": null,
+     "argName": "o"
+    }
+   ]
+  },
+  {
+   "name": "updateQyCwcshZt",
+   "verb": "POST",
+   "controller": "cwcsh",
+   "fn": "updateCwcshStatus",
+   "argCount": 4,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o"
+   ],
+   "fields": [
+    {
+     "key": "zt",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "ztdm",
+     "fromArg": 3,
+     "argName": "o"
+    }
+   ]
+  },
+  {
+   "name": "updateQySfwxcsh",
+   "verb": "POST",
+   "controller": "cwcsh",
+   "fn": "setWxcsh",
+   "argCount": 6,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o",
+    "i",
+    "s"
+   ],
+   "fields": [
+    {
+     "key": "ztdm",
+     "fromArg": 3,
+     "argName": "o"
+    },
+    {
+     "key": "cwcshProcess",
+     "fromArg": 4,
+     "argName": "i"
+    },
+    {
+     "key": "cwcshType",
+     "fromArg": 5,
+     "argName": "s"
+    }
+   ]
+  },
+  {
+   "name": "getZczjList",
+   "verb": "GET",
+   "controller": "assetBase",
+   "fn": "getZcJtList",
+   "argCount": 6,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o",
+    "i",
+    "s"
+   ],
+   "fields": [
+    {
+     "key": "qyid",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 3,
+     "argName": "o"
+    },
+    {
+     "key": "zclx",
+     "fromArg": 4,
+     "argName": "i"
+    }
+   ]
+  },
+  {
+   "name": "copyAllZclxZjtxToThisQj",
+   "verb": "GET",
+   "controller": "assetBase",
+   "fn": "getZtzj",
+   "argCount": 4,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o"
+   ],
+   "fields": [
+    {
+     "key": "qyid",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "zcid",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 3,
+     "argName": "o"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": null,
+     "argName": "i"
+    }
+   ]
+  },
+  {
+   "name": "getZcZjztRq",
+   "verb": "GET",
+   "controller": "assetBase",
+   "fn": "getZtzj",
+   "argCount": 5,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o",
+    "i"
+   ],
+   "fields": [
+    {
+     "key": "qyid",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "zcid",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 3,
+     "argName": "o"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 4,
+     "argName": "i"
+    }
+   ]
+  },
+  {
+   "name": "batchPzCheckTaxKmForNotRzAndRz",
+   "verb": "POST",
+   "controller": "invoiceJx",
+   "fn": "checkTaxKmForBatchCreatePz",
+   "argCount": 3,
+   "args": [
+    "t",
+    "n",
+    "r"
+   ],
+   "fields": [
+    {
+     "key": "qyid",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 2,
+     "argName": "r"
+    }
+   ]
+  },
+  {
+   "name": "getOrderInvoice",
+   "verb": "POST",
+   "controller": "invoice",
+   "fn": "getUserBehaveSort",
+   "argCount": 6,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o",
+    "i",
+    "s"
+   ],
+   "fields": [
+    {
+     "key": "qyid",
+     "fromArg": null,
+     "argName": "Gu"
+    }
+   ]
+  },
+  {
+   "name": "batchUpdateInvoiceNotRz",
+   "verb": "POST",
+   "controller": "invoiceJx",
+   "fn": "batchUpdateJxBillNoRz",
+   "argCount": 6,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o",
+    "i",
+    "s"
+   ],
+   "fields": [
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "fpids",
+     "fromArg": null,
+     "argName": "e"
+    },
+    {
+     "key": "qyid",
+     "fromArg": null,
+     "argName": "Gu"
+    },
+    {
+     "key": "dealType",
+     "fromArg": 4,
+     "argName": "i"
+    },
+    {
+     "key": "isAllSelected",
+     "fromArg": 5,
+     "argName": "s"
+    }
+   ]
+  },
+  {
+   "name": "checkDkComInvoicePzzt",
+   "verb": "POST",
+   "controller": "invoiceJx",
+   "fn": "checkDkJxBillPzZt",
+   "argCount": 4,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o"
+   ],
+   "fields": [
+    {
+     "key": "fpids",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 3,
+     "argName": "o"
+    },
+    {
+     "key": "ztdm",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "qyid",
+     "fromArg": null,
+     "argName": "Gu"
+    }
+   ]
+  },
+  {
+   "name": "deleteCheckComInvoiceChhs",
+   "verb": "GET",
+   "controller": "invoice",
+   "fn": "batchDeleteBill",
+   "argCount": 6,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o",
+    "i",
+    "s"
+   ],
+   "fields": [
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "null",
+     "fromArg": 4,
+     "argName": "i"
+    },
+    {
+     "key": "qyid",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 3,
+     "argName": "o"
+    }
+   ]
+  },
+  {
+   "name": "deleteCheckComInvoiceChhs",
+   "verb": "POST",
+   "controller": "invoice",
+   "fn": "batchDeleteBill",
+   "argCount": 6,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o",
+    "i",
+    "s"
+   ],
+   "fields": [
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "null",
+     "fromArg": 4,
+     "argName": "i"
+    },
+    {
+     "key": "qyid",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 3,
+     "argName": "o"
+    }
+   ]
+  },
+  {
+   "name": "getAllDkCominvoice",
+   "verb": "POST",
+   "controller": "invoiceJx",
+   "fn": "getAllDkJxBillList",
+   "argCount": 6,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o",
+    "i",
+    "s"
+   ],
+   "fields": [
+    {
+     "key": "fphm",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 4,
+     "argName": "i"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 5,
+     "argName": "s"
+    },
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "qyid",
+     "fromArg": null,
+     "argName": "Gu"
+    },
+    {
+     "key": "rzrq",
+     "fromArg": 3,
+     "argName": "o"
+    },
+    {
+     "key": "rzzt",
+     "fromArg": 1,
+     "argName": "n"
+    }
+   ]
+  },
+  {
+   "name": "getComInvoiceListForBalance",
+   "verb": "POST",
+   "controller": "invoice",
+   "fn": "getBillListForBalance",
+   "argCount": 23,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o",
+    "i",
+    "s",
+    "l",
+    "a",
+    "d",
+    "c",
+    "u",
+    "f",
+    "m",
+    "j",
+    "z",
+    "p",
+    "y",
+    "k",
+    "h",
+    "_",
+    "v",
+    "g",
+    "b"
+   ],
+   "fields": [
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "qyid",
+     "fromArg": null,
+     "argName": "Gu"
+    }
+   ]
+  },
+  {
+   "name": "getRzComInvoiceKm",
+   "verb": "GET",
+   "controller": "invoiceJx",
+   "fn": "getTaxKm",
+   "argCount": 3,
+   "args": [
+    "t",
+    "n",
+    "r"
+   ],
+   "fields": [
+    {
+     "key": "qyid",
+     "fromArg": null,
+     "argName": "Gu"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 2,
+     "argName": "r"
+    }
+   ]
+  },
+  {
+   "name": "getRzComInvoiceKm",
+   "verb": "POST",
+   "controller": "invoiceJx",
+   "fn": "getTaxKm",
+   "argCount": 3,
+   "args": [
+    "t",
+    "n",
+    "r"
+   ],
+   "fields": [
+    {
+     "key": "qyid",
+     "fromArg": null,
+     "argName": "Gu"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 2,
+     "argName": "r"
+    }
+   ]
+  },
+  {
+   "name": "getYwlxList",
+   "verb": "POST",
+   "controller": "invoiceJx",
+   "fn": "getYwlxList",
+   "argCount": 6,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o=!1",
+    "i",
+    "s"
+   ],
+   "fields": [
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "qyid",
+     "fromArg": null,
+     "argName": "Gu"
+    },
+    {
+     "key": "plbc",
+     "fromArg": null,
+     "argName": "o"
+    },
+    {
+     "key": "sfmj",
+     "fromArg": 4,
+     "argName": "i"
+    },
+    {
+     "key": "qdType",
+     "fromArg": 5,
+     "argName": "s"
+    }
+   ]
+  },
+  {
+   "name": "getfpsphz",
+   "verb": "GET",
+   "controller": "invoiceJx",
+   "fn": "getBillJxHz",
+   "argCount": 3,
+   "args": [
+    "t",
+    "n",
+    "r"
+   ],
+   "fields": [
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "qyid",
+     "fromArg": null,
+     "argName": "o"
+    },
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    }
+   ]
+  },
+  {
+   "name": "getfpsphz",
+   "verb": "POST",
+   "controller": "invoiceJx",
+   "fn": "getBillJxHz",
+   "argCount": 5,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o",
+    "i=!1"
+   ],
+   "fields": [
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "qyid",
+     "fromArg": 3,
+     "argName": "o"
+    },
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    }
+   ]
+  },
+  {
+   "name": "startCollectFp",
+   "verb": "POST",
+   "controller": "invoiceCollect",
+   "fn": "sendTask",
+   "argCount": 14,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o",
+    "i",
+    "s",
+    "l",
+    "a",
+    "d",
+    "c",
+    "u",
+    "f",
+    "m",
+    "j"
+   ],
+   "fields": [
+    {
+     "key": "jxxlx",
+     "fromArg": 8,
+     "argName": "d"
+    },
+    {
+     "key": "qyid",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "sfky",
+     "fromArg": 10,
+     "argName": "u"
+    },
+    {
+     "key": "areaCode",
+     "fromArg": 9,
+     "argName": "c"
+    },
+    {
+     "key": "ztdm",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 3,
+     "argName": "o"
+    },
+    {
+     "key": "gsid",
+     "fromArg": 11,
+     "argName": "f"
+    },
+    {
+     "key": "beginDate",
+     "fromArg": 6,
+     "argName": "l"
+    },
+    {
+     "key": "endDate",
+     "fromArg": 7,
+     "argName": "a"
+    },
+    {
+     "key": "companyName",
+     "fromArg": 12,
+     "argName": "m"
+    },
+    {
+     "key": "taxlayerNo",
+     "fromArg": 13,
+     "argName": "j"
+    }
+   ]
+  },
+  {
+   "name": "updateCominvoiceDkzt",
+   "verb": "POST",
+   "controller": "invoiceJx",
+   "fn": "batchUpdateJxBillDkzt",
+   "argCount": 5,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o",
+    "i"
+   ],
+   "fields": [
+    {
+     "key": "dkzt",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "fpids",
+     "fromArg": null,
+     "argName": "e"
+    },
+    {
+     "key": "ztdm",
+     "fromArg": 4,
+     "argName": "i"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 3,
+     "argName": "o"
+    },
+    {
+     "key": "qyid",
+     "fromArg": null,
+     "argName": "Gu"
+    }
+   ]
+  },
+  {
+   "name": "getGzZxfjkcZbAllInfoList",
+   "verb": "GET",
+   "controller": "zxfjkc",
+   "fn": "getGzZxfjkcZbAllInfoList",
+   "argCount": 8,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o",
+    "i",
+    "s",
+    "l",
+    "a"
+   ],
+   "fields": [
+    {
+     "key": "qyid",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "ztdm",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 3,
+     "argName": "o"
+    },
+    {
+     "key": "page",
+     "fromArg": 4,
+     "argName": "i"
+    },
+    {
+     "key": "size",
+     "fromArg": 5,
+     "argName": "s"
+    },
+    {
+     "key": "conditionType",
+     "fromArg": 6,
+     "argName": "l"
+    },
+    {
+     "key": "condition",
+     "fromArg": 7,
+     "argName": "a"
+    }
+   ]
+  },
+  {
+   "name": "deleteGzZxfjkcZbInfo",
+   "verb": "POST",
+   "controller": "zxfjkc",
+   "fn": "deleteGzZxfjkcZbInfo",
+   "argCount": 5,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o",
+    "i"
+   ],
+   "fields": [
+    {
+     "key": "qyid",
+     "fromArg": null,
+     "argName": "Gu"
+    },
+    {
+     "key": "type",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 3,
+     "argName": "o"
+    },
+    {
+     "key": "zxfjkcIdList",
+     "fromArg": 4,
+     "argName": "i"
+    }
+   ]
+  },
+  {
+   "name": "getMxInfoByRyxx",
+   "verb": "GET",
+   "controller": "zxfjkc",
+   "fn": "queryForPageByType",
+   "argCount": 6,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o",
+    "i",
+    "s"
+   ],
+   "fields": [
+    {
+     "key": "qyid",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "ztdm",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "type",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 3,
+     "argName": "o"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 4,
+     "argName": "i"
+    },
+    {
+     "key": "page",
+     "fromArg": 5,
+     "argName": "s"
+    },
+    {
+     "key": "size",
+     "fromArg": null,
+     "argName": "l"
+    },
+    {
+     "key": "conditionType",
+     "fromArg": null,
+     "argName": "a"
+    },
+    {
+     "key": "condition",
+     "fromArg": null,
+     "argName": "d"
+    }
+   ]
+  },
+  {
+   "name": "getGzZxfjkcZbInfoList",
+   "verb": "GET",
+   "controller": "zxfjkc",
+   "fn": "queryForPageByType",
+   "argCount": 9,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o",
+    "i",
+    "s",
+    "l",
+    "a",
+    "d"
+   ],
+   "fields": [
+    {
+     "key": "qyid",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "ztdm",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "type",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 3,
+     "argName": "o"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 4,
+     "argName": "i"
+    },
+    {
+     "key": "page",
+     "fromArg": 5,
+     "argName": "s"
+    },
+    {
+     "key": "size",
+     "fromArg": 6,
+     "argName": "l"
+    },
+    {
+     "key": "conditionType",
+     "fromArg": 7,
+     "argName": "a"
+    },
+    {
+     "key": "condition",
+     "fromArg": 8,
+     "argName": "d"
+    }
+   ]
+  },
+  {
+   "name": "checkHasZxfjkcByZtdm",
+   "verb": "GET",
+   "controller": "zxfjkc",
+   "fn": "checkHasZxfjkcByZtdm",
+   "argCount": 4,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o"
+   ],
+   "fields": [
+    {
+     "key": "qyid",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 3,
+     "argName": "o"
+    }
+   ]
+  },
+  {
+   "name": "saveJxjy",
+   "verb": "POST",
+   "controller": "zxfjkc",
+   "fn": "sjcj",
+   "argCount": 1,
+   "args": [
+    "t"
+   ],
+   "fields": [
+    {
+     "key": "qyid",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": null,
+     "argName": "r"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": null,
+     "argName": "o"
+    }
+   ]
+  },
+  {
+   "name": "calGsAndZxfjkcJe",
+   "verb": "GET",
+   "controller": "zxfjkc",
+   "fn": "sjcj",
+   "argCount": 4,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o"
+   ],
+   "fields": [
+    {
+     "key": "qyid",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 3,
+     "argName": "o"
+    }
+   ]
+  },
+  {
+   "name": "sendZxfjkcCjTask",
+   "verb": "GET",
+   "controller": "zxfjkc",
+   "fn": "sjcj",
+   "argCount": 4,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o"
+   ],
+   "fields": [
+    {
+     "key": "qyid",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 3,
+     "argName": "o"
+    }
+   ]
+  },
+  {
+   "name": "getRyxxForTask",
+   "verb": "GET",
+   "controller": "zxfjkc",
+   "fn": "sjcjzt",
+   "argCount": 4,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o"
+   ],
+   "fields": [
+    {
+     "key": "qyid",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 3,
+     "argName": "o"
+    }
+   ]
+  },
+  {
+   "name": "saveBdtq",
+   "verb": "POST",
+   "controller": "yhdj",
+   "fn": "saveBdtq",
+   "argCount": 5,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o",
+    "i"
+   ],
+   "fields": [
+    {
+     "key": "yhzhid",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "qyid",
+     "fromArg": 3,
+     "argName": "o"
+    },
+    {
+     "key": "bzid",
+     "fromArg": 4,
+     "argName": "i"
+    }
+   ]
+  },
+  {
+   "name": "queryListByTypeAndModuleForUse",
+   "verb": "POST",
+   "controller": "habitDict",
+   "fn": "queryListHasChildrenByTypeAndModule",
+   "argCount": 2,
+   "args": [
+    "t",
+    "n"
+   ],
+   "fields": [
+    {
+     "key": "type",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "module",
+     "fromArg": 1,
+     "argName": "n"
+    }
+   ]
+  },
+  {
+   "name": "queryListHasChildrenByTypeAndModuleForUse",
+   "verb": "POST",
+   "controller": "habitDict",
+   "fn": "queryListHasChildrenByTypeAndModule",
+   "argCount": 2,
+   "args": [
+    "t",
+    "n"
+   ],
+   "fields": [
+    {
+     "key": "type",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "module",
+     "fromArg": 1,
+     "argName": "n"
+    }
+   ]
+  },
+  {
+   "name": "getAllFzhsList",
+   "verb": "GET",
+   "controller": "ztkm",
+   "fn": "selectAllZtkm",
+   "argCount": 0,
+   "args": [],
+   "fields": [
+    {
+     "key": "ztdm",
+     "fromArg": null,
+     "argName": "t"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": null,
+     "argName": "n"
+    }
+   ]
+  },
+  {
+   "name": "getAllFzhsList",
+   "verb": "POST",
+   "controller": "ztkm",
+   "fn": "selectAllZtkm",
+   "argCount": 0,
+   "args": [],
+   "fields": [
+    {
+     "key": "ztdm",
+     "fromArg": null,
+     "argName": "t"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": null,
+     "argName": "n"
+    }
+   ]
+  },
+  {
+   "name": "getAllKmList",
+   "verb": "GET",
+   "controller": "ztkm",
+   "fn": "selectAllZtkm",
+   "argCount": 2,
+   "args": [
+    "t",
+    "n"
+   ],
+   "fields": [
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    }
+   ]
+  },
+  {
+   "name": "getAllKmList",
+   "verb": "POST",
+   "controller": "ztkm",
+   "fn": "selectAllZtkm",
+   "argCount": 2,
+   "args": [
+    "t",
+    "n"
+   ],
+   "fields": [
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    }
+   ]
+  },
+  {
+   "name": "getAllZtkm2",
+   "verb": "POST",
+   "controller": "ztkm",
+   "fn": "selectAllZtkm",
+   "argCount": 4,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o"
+   ],
+   "fields": [
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    }
+   ]
+  },
+  {
+   "name": "getAllZtkmAndBzInfo",
+   "verb": "GET",
+   "controller": "ztkm",
+   "fn": "selectAllZtkm",
+   "argCount": 4,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o"
+   ],
+   "fields": [
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    }
+   ]
+  },
+  {
+   "name": "getAllZtkmAndBzInfo",
+   "verb": "POST",
+   "controller": "ztkm",
+   "fn": "selectAllZtkm",
+   "argCount": 3,
+   "args": [
+    "t",
+    "n",
+    "r"
+   ],
+   "fields": [
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    }
+   ]
+  },
+  {
+   "name": "getDeleteZtkmRemindInfo",
+   "verb": "GET",
+   "controller": "ztkm",
+   "fn": "validateZtkmRemove",
+   "argCount": 3,
+   "args": [
+    "t",
+    "n",
+    "r"
+   ],
+   "fields": [
+    {
+     "key": "id",
+     "fromArg": null,
+     "argName": "o"
+    },
+    {
+     "key": "isCwcsh",
+     "fromArg": null,
+     "argName": "i"
+    }
+   ]
+  },
+  {
+   "name": "getDeleteZtkmRemindInfo",
+   "verb": "POST",
+   "controller": "ztkm",
+   "fn": "validateZtkmRemove",
+   "argCount": 5,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o",
+    "i"
+   ],
+   "fields": [
+    {
+     "key": "id",
+     "fromArg": 3,
+     "argName": "o"
+    },
+    {
+     "key": "isCwcsh",
+     "fromArg": 4,
+     "argName": "i"
+    }
+   ]
+  },
+  {
+   "name": "getFmjKmList",
+   "verb": "GET",
+   "controller": "stockCost",
+   "fn": "getAllMjkmExcept14",
+   "argCount": 3,
+   "args": [
+    "t",
+    "n",
+    "r"
+   ],
+   "fields": [
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "qyid",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    }
+   ]
+  },
+  {
+   "name": "getMjkmSjkmList",
+   "verb": "GET",
+   "controller": "ztkm",
+   "fn": "selectNextKmbm",
+   "argCount": 3,
+   "args": [
+    "t",
+    "n",
+    "r"
+   ],
+   "fields": [
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kmbm",
+     "fromArg": null,
+     "argName": "i"
+    }
+   ]
+  },
+  {
+   "name": "getNextKmbm",
+   "verb": "GET",
+   "controller": "ztkm",
+   "fn": "selectNextKmbm",
+   "argCount": 4,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o"
+   ],
+   "fields": [
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kmbm",
+     "fromArg": null,
+     "argName": "i"
+    }
+   ]
+  },
+  {
+   "name": "getNextKmbm",
+   "verb": "POST",
+   "controller": "ztkm",
+   "fn": "selectNextKmbm",
+   "argCount": 5,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o",
+    "i"
+   ],
+   "fields": [
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kmbm",
+     "fromArg": 4,
+     "argName": "i"
+    }
+   ]
+  },
+  {
+   "name": "saveUserConfigureZtkm",
+   "verb": "GET",
+   "controller": "cost",
+   "fn": "addCostType",
+   "argCount": 9,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o",
+    "i",
+    "s",
+    "l",
+    "a",
+    "d"
+   ],
+   "fields": [
+    {
+     "key": "qyid",
+     "fromArg": 6,
+     "argName": "l"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "costTypeName",
+     "fromArg": 7,
+     "argName": "a"
+    },
+    {
+     "key": "parentKmbm",
+     "fromArg": 8,
+     "argName": "d"
+    }
+   ]
+  },
+  {
+   "name": "getYwlxRuleListInvoice",
+   "verb": "POST",
+   "controller": "invoice",
+   "fn": "batchGetKmInfo",
+   "argCount": 9,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o",
+    "i",
+    "s=\"\"",
+    "l",
+    "a",
+    "d"
+   ],
+   "fields": [
+    {
+     "key": "fpids",
+     "fromArg": null,
+     "argName": "s"
+    },
+    {
+     "key": "jxxlx",
+     "fromArg": 8,
+     "argName": "d"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": null,
+     "argName": "Gu"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": null,
+     "argName": "Gu"
+    },
+    {
+     "key": "qyid",
+     "fromArg": null,
+     "argName": "Gu"
+    },
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    }
+   ]
+  },
+  {
+   "name": "checkSfIsExit",
+   "verb": "GET",
+   "controller": "invoice",
+   "fn": "checkTaxExist",
+   "argCount": 4,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o"
+   ],
+   "fields": [
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "qyid",
+     "fromArg": null,
+     "argName": "Gu"
+    }
+   ]
+  },
+  {
+   "name": "checkSfIsExit",
+   "verb": "POST",
+   "controller": "invoice",
+   "fn": "checkTaxExist",
+   "argCount": 4,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o"
+   ],
+   "fields": [
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "qyid",
+     "fromArg": null,
+     "argName": "Gu"
+    }
+   ]
+  },
+  {
+   "name": "getFpcjLastDate",
+   "verb": "POST",
+   "controller": "invoice",
+   "fn": "batchGetKmInfo",
+   "argCount": 4,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o"
+   ],
+   "fields": [
+    {
+     "key": "fpids",
+     "fromArg": null,
+     "argName": "i"
+    },
+    {
+     "key": "jxxlx",
+     "fromArg": null,
+     "argName": "a"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": null,
+     "argName": "Gu"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": null,
+     "argName": "Gu"
+    },
+    {
+     "key": "qyid",
+     "fromArg": null,
+     "argName": "Gu"
+    },
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    }
+   ]
+  },
+  {
+   "name": "getQdDwmcSupplyDataListInvoice",
+   "verb": "POST",
+   "controller": "invoice",
+   "fn": "batchGetKmInfo",
+   "argCount": 8,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o",
+    "i",
+    "s",
+    "l",
+    "a"
+   ],
+   "fields": [
+    {
+     "key": "fpids",
+     "fromArg": 4,
+     "argName": "i"
+    },
+    {
+     "key": "jxxlx",
+     "fromArg": 7,
+     "argName": "a"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": null,
+     "argName": "Gu"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": null,
+     "argName": "Gu"
+    },
+    {
+     "key": "qyid",
+     "fromArg": null,
+     "argName": "Gu"
+    },
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    }
+   ]
+  },
+  {
+   "name": "copyInvoiceData",
+   "verb": "POST",
+   "controller": "invoice",
+   "fn": "batchDeleteBill",
+   "argCount": 6,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o",
+    "i",
+    "s"
+   ],
+   "fields": [
+    {
+     "key": "ztdm",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "null",
+     "fromArg": 4,
+     "argName": "i"
+    },
+    {
+     "key": "qyid",
+     "fromArg": 3,
+     "argName": "o"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 0,
+     "argName": "t"
+    }
+   ]
+  },
+  {
+   "name": "deleteCheckInvoiceChhs",
+   "verb": "POST",
+   "controller": "invoice",
+   "fn": "batchDeleteBill",
+   "argCount": 6,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o",
+    "i",
+    "s"
+   ],
+   "fields": [
+    {
+     "key": "ztdm",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "null",
+     "fromArg": 4,
+     "argName": "i"
+    },
+    {
+     "key": "qyid",
+     "fromArg": 3,
+     "argName": "o"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 0,
+     "argName": "t"
+    }
+   ]
+  },
+  {
+   "name": "excuteInvoiceCollect",
+   "verb": "POST",
+   "controller": "bz",
+   "fn": "selectAll",
+   "argCount": 1,
+   "args": [
+    "t"
+   ],
+   "fields": [
+    {
+     "key": "ztdm",
+     "fromArg": null,
+     "argName": "n"
+    }
+   ]
+  },
+  {
+   "name": "getBzHlList",
+   "verb": "GET",
+   "controller": "bz",
+   "fn": "selectAll",
+   "argCount": 3,
+   "args": [
+    "t",
+    "n",
+    "r"
+   ],
+   "fields": [
+    {
+     "key": "ztdm",
+     "fromArg": 1,
+     "argName": "n"
+    }
+   ]
+  },
+  {
+   "name": "getBzHlList",
+   "verb": "POST",
+   "controller": "bz",
+   "fn": "selectAll",
+   "argCount": 3,
+   "args": [
+    "t",
+    "n",
+    "r"
+   ],
+   "fields": [
+    {
+     "key": "ztdm",
+     "fromArg": 1,
+     "argName": "n"
+    }
+   ]
+  },
+  {
+   "name": "getCanFpCj",
+   "verb": "GET",
+   "controller": "invoiceCollect",
+   "fn": "supportTask",
+   "argCount": 5,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o",
+    "i"
+   ],
+   "fields": [
+    {
+     "key": "jxxlx",
+     "fromArg": null,
+     "argName": "l"
+    },
+    {
+     "key": "qyid",
+     "fromArg": 3,
+     "argName": "o"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "sfky",
+     "fromArg": null,
+     "argName": "a"
+    },
+    {
+     "key": "areaCode",
+     "fromArg": null,
+     "argName": "s"
+    }
+   ]
+  },
+  {
+   "name": "getCanFpCj",
+   "verb": "POST",
+   "controller": "invoiceCollect",
+   "fn": "supportTask",
+   "argCount": 8,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o",
+    "i",
+    "s",
+    "l",
+    "a"
+   ],
+   "fields": [
+    {
+     "key": "jxxlx",
+     "fromArg": 6,
+     "argName": "l"
+    },
+    {
+     "key": "qyid",
+     "fromArg": 3,
+     "argName": "o"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "sfky",
+     "fromArg": 7,
+     "argName": "a"
+    },
+    {
+     "key": "areaCode",
+     "fromArg": 5,
+     "argName": "s"
+    }
+   ]
+  },
+  {
+   "name": "getForeignCurrencyInvoice",
+   "verb": "GET",
+   "controller": "invoice",
+   "fn": "findWbBills",
+   "argCount": 5,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o",
+    "i"
+   ],
+   "fields": [
+    {
+     "key": "fpids",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "jxxlx",
+     "fromArg": null,
+     "argName": "s"
+    },
+    {
+     "key": "qyid",
+     "fromArg": null,
+     "argName": "Gu"
+    },
+    {
+     "key": "ztdm",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 3,
+     "argName": "o"
+    }
+   ]
+  },
+  {
+   "name": "getForeignCurrencyInvoice",
+   "verb": "POST",
+   "controller": "invoice",
+   "fn": "findWbBills",
+   "argCount": 6,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o",
+    "i",
+    "s"
+   ],
+   "fields": [
+    {
+     "key": "fpids",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "jxxlx",
+     "fromArg": 5,
+     "argName": "s"
+    },
+    {
+     "key": "qyid",
+     "fromArg": null,
+     "argName": "Gu"
+    },
+    {
+     "key": "ztdm",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 3,
+     "argName": "o"
+    }
+   ]
+  },
+  {
+   "name": "getFpCjStatus",
+   "verb": "GET",
+   "controller": "invoiceCollect",
+   "fn": "queryTaskResult",
+   "argCount": 5,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o",
+    "i"
+   ],
+   "fields": [
+    {
+     "key": "jxxlx",
+     "fromArg": null,
+     "argName": "s"
+    },
+    {
+     "key": "qyid",
+     "fromArg": 3,
+     "argName": "o"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 2,
+     "argName": "r"
+    }
+   ]
+  },
+  {
+   "name": "getFpCjStatus",
+   "verb": "POST",
+   "controller": "invoiceCollect",
+   "fn": "queryTaskResult",
+   "argCount": 6,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o",
+    "i",
+    "s"
+   ],
+   "fields": [
+    {
+     "key": "jxxlx",
+     "fromArg": 5,
+     "argName": "s"
+    },
+    {
+     "key": "qyid",
+     "fromArg": 3,
+     "argName": "o"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 2,
+     "argName": "r"
+    }
+   ]
+  },
+  {
+   "name": "getFpGfList",
+   "verb": "GET",
+   "controller": "invoiceCommon",
+   "fn": "queryWlqyList",
+   "argCount": 3,
+   "args": [
+    "t",
+    "n",
+    "r"
+   ],
+   "fields": [
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "qyid",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "qdType",
+     "fromArg": null,
+     "argName": "o"
+    },
+    {
+     "key": "sfmj",
+     "fromArg": null,
+     "argName": "i"
+    }
+   ]
+  },
+  {
+   "name": "getFpGfList",
+   "verb": "POST",
+   "controller": "invoiceCommon",
+   "fn": "queryWlqyList",
+   "argCount": 5,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o",
+    "i"
+   ],
+   "fields": [
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "qyid",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "qdType",
+     "fromArg": 3,
+     "argName": "o"
+    },
+    {
+     "key": "sfmj",
+     "fromArg": 4,
+     "argName": "i"
+    }
+   ]
+  },
+  {
+   "name": "getFwList",
+   "verb": "GET",
+   "controller": "invoiceXx",
+   "fn": "getFwList",
+   "argCount": 1,
+   "args": [
+    "t"
+   ],
+   "fields": [
+    {
+     "key": "kjnd",
+     "fromArg": null,
+     "argName": "window"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": null,
+     "argName": "window"
+    }
+   ]
+  },
+  {
+   "name": "getFwList",
+   "verb": "POST",
+   "controller": "invoiceXx",
+   "fn": "getFwList",
+   "argCount": 1,
+   "args": [
+    "t"
+   ],
+   "fields": [
+    {
+     "key": "kjnd",
+     "fromArg": null,
+     "argName": "window"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": null,
+     "argName": "window"
+    }
+   ]
+  },
+  {
+   "name": "getInvoiceListForBalance",
+   "verb": "POST",
+   "controller": "invoice",
+   "fn": "getBillListForBalance",
+   "argCount": 23,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o",
+    "i",
+    "s",
+    "l",
+    "a",
+    "d",
+    "c",
+    "u",
+    "f",
+    "m",
+    "j",
+    "z",
+    "p",
+    "y",
+    "k",
+    "h",
+    "_",
+    "v",
+    "g",
+    "b"
+   ],
+   "fields": [
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "qyid",
+     "fromArg": null,
+     "argName": "Gu"
+    }
+   ]
+  },
+  {
+   "name": "getInvoiceSlSmdzList",
+   "verb": "GET",
+   "controller": "invoiceXx",
+   "fn": "getSlSmDzList",
+   "argCount": 3,
+   "args": [
+    "t",
+    "n",
+    "r"
+   ],
+   "fields": [
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "qyid",
+     "fromArg": null,
+     "argName": "Gu"
+    }
+   ]
+  },
+  {
+   "name": "getInvoiceSlSmdzList",
+   "verb": "POST",
+   "controller": "invoiceXx",
+   "fn": "getSlSmDzList",
+   "argCount": 3,
+   "args": [
+    "t",
+    "n",
+    "r"
+   ],
+   "fields": [
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "qyid",
+     "fromArg": null,
+     "argName": "Gu"
+    }
+   ]
+  },
+  {
+   "name": "getParentDealingsZtkm",
+   "verb": "GET",
+   "controller": "invoice",
+   "fn": "getWbZtkmList",
+   "argCount": 2,
+   "args": [
+    "t",
+    "n"
+   ],
+   "fields": [
+    {
+     "key": "kjnd",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "qyid",
+     "fromArg": null,
+     "argName": "Gu"
+    }
+   ]
+  },
+  {
+   "name": "getParentDealingsZtkm",
+   "verb": "POST",
+   "controller": "invoice",
+   "fn": "getWbZtkmList",
+   "argCount": 2,
+   "args": [
+    "t",
+    "n"
+   ],
+   "fields": [
+    {
+     "key": "kjnd",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "qyid",
+     "fromArg": null,
+     "argName": "Gu"
+    }
+   ]
+  },
+  {
+   "name": "getQyStatus",
+   "verb": "POST",
+   "controller": "invoiceXx",
+   "fn": "getSrlxList",
+   "argCount": 1,
+   "args": [
+    "t"
+   ],
+   "fields": [
+    {
+     "key": "kjnd",
+     "fromArg": null,
+     "argName": "n"
+    },
+    {
+     "key": "qyid",
+     "fromArg": null,
+     "argName": "Gu"
+    }
+   ]
+  },
+  {
+   "name": "getSrlxList",
+   "verb": "GET",
+   "controller": "invoiceXx",
+   "fn": "getSrlxList",
+   "argCount": 2,
+   "args": [
+    "t",
+    "n"
+   ],
+   "fields": [
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "qyid",
+     "fromArg": null,
+     "argName": "Gu"
+    }
+   ]
+  },
+  {
+   "name": "getSrlxList",
+   "verb": "POST",
+   "controller": "invoiceXx",
+   "fn": "getSrlxList",
+   "argCount": 2,
+   "args": [
+    "t",
+    "n"
+   ],
+   "fields": [
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "qyid",
+     "fromArg": null,
+     "argName": "Gu"
+    }
+   ]
+  },
+  {
+   "name": "getXxDataXmlForGdSb",
+   "verb": "POST",
+   "controller": "cost",
+   "fn": "queryCostSupplyComplete",
+   "argCount": 3,
+   "args": [
+    "t",
+    "n",
+    "r"
+   ],
+   "fields": [
+    {
+     "key": "qyid",
+     "fromArg": null,
+     "argName": "i"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "isAllSelected",
+     "fromArg": null,
+     "argName": "l"
+    },
+    {
+     "key": "invertCostIdList",
+     "fromArg": null,
+     "argName": "u"
+    },
+    {
+     "key": "djStatus",
+     "fromArg": null,
+     "argName": "d"
+    },
+    {
+     "key": "sfrz",
+     "fromArg": null,
+     "argName": "c"
+    },
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    }
+   ]
+  },
+  {
+   "name": "getYwlxRuleList",
+   "verb": "POST",
+   "controller": "cost",
+   "fn": "queryCostSupplyComplete",
+   "argCount": 11,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o",
+    "i",
+    "s",
+    "l",
+    "a",
+    "d",
+    "c",
+    "u"
+   ],
+   "fields": [
+    {
+     "key": "qyid",
+     "fromArg": 4,
+     "argName": "i"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "isAllSelected",
+     "fromArg": 6,
+     "argName": "l"
+    },
+    {
+     "key": "invertCostIdList",
+     "fromArg": 10,
+     "argName": "u"
+    },
+    {
+     "key": "djStatus",
+     "fromArg": 8,
+     "argName": "d"
+    },
+    {
+     "key": "sfrz",
+     "fromArg": 9,
+     "argName": "c"
+    },
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    }
+   ]
+  },
+  {
+   "name": "getfpkphz",
+   "verb": "GET",
+   "controller": "invoiceXx",
+   "fn": "getBillXxHz",
+   "argCount": 3,
+   "args": [
+    "t",
+    "n",
+    "r"
+   ],
+   "fields": [
+    {
+     "key": "kjnd",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "ztdm",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "qyid",
+     "fromArg": null,
+     "argName": "o"
+    }
+   ]
+  },
+  {
+   "name": "getfpkphz",
+   "verb": "POST",
+   "controller": "invoiceXx",
+   "fn": "getBillXxHz",
+   "argCount": 4,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o"
+   ],
+   "fields": [
+    {
+     "key": "kjnd",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "ztdm",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "qyid",
+     "fromArg": 3,
+     "argName": "o"
+    }
+   ]
+  },
+  {
+   "name": "matchForeignCurrency",
+   "verb": "GET",
+   "controller": "invoice",
+   "fn": "unMatchWbBills",
+   "argCount": 5,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o",
+    "i"
+   ],
+   "fields": [
+    {
+     "key": "fpids",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "jxxlx",
+     "fromArg": null,
+     "argName": "s"
+    },
+    {
+     "key": "ztdm",
+     "fromArg": null,
+     "argName": "Gu"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 3,
+     "argName": "o"
+    },
+    {
+     "key": "qyid",
+     "fromArg": null,
+     "argName": "Gu"
+    }
+   ]
+  },
+  {
+   "name": "matchForeignCurrency",
+   "verb": "POST",
+   "controller": "invoice",
+   "fn": "unMatchWbBills",
+   "argCount": 6,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o",
+    "i",
+    "s"
+   ],
+   "fields": [
+    {
+     "key": "fpids",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "jxxlx",
+     "fromArg": 5,
+     "argName": "s"
+    },
+    {
+     "key": "ztdm",
+     "fromArg": null,
+     "argName": "Gu"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 3,
+     "argName": "o"
+    },
+    {
+     "key": "qyid",
+     "fromArg": null,
+     "argName": "Gu"
+    }
+   ]
+  },
+  {
+   "name": "getQdDwmcSupplyDataList",
+   "verb": "POST",
+   "controller": "cost",
+   "fn": "queryCostSupplyComplete",
+   "argCount": 11,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o",
+    "i",
+    "s",
+    "l",
+    "a",
+    "d",
+    "c",
+    "u"
+   ],
+   "fields": [
+    {
+     "key": "qyid",
+     "fromArg": 7,
+     "argName": "a"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "isAllSelected",
+     "fromArg": 5,
+     "argName": "s"
+    },
+    {
+     "key": "invertCostIdList",
+     "fromArg": 10,
+     "argName": "u"
+    },
+    {
+     "key": "djStatus",
+     "fromArg": 8,
+     "argName": "d"
+    },
+    {
+     "key": "sfrz",
+     "fromArg": 9,
+     "argName": "c"
+    },
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    }
+   ]
+  },
+  {
+   "name": "saveFpSupplyComplete",
+   "verb": "POST",
+   "controller": "cost",
+   "fn": "saveCostSupplyComplete",
+   "argCount": 8,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o",
+    "i",
+    "s",
+    "l",
+    "a"
+   ],
+   "fields": [
+    {
+     "key": "qyid",
+     "fromArg": 4,
+     "argName": "i"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "costDetailList",
+     "fromArg": 5,
+     "argName": "s"
+    },
+    {
+     "key": "sfldz",
+     "fromArg": 7,
+     "argName": "a"
+    }
+   ]
+  },
+  {
+   "name": "batchSendSalaryCollectTask",
+   "verb": "POST",
+   "controller": "gzKm",
+   "fn": "autoSetJtkm",
+   "argCount": 2,
+   "args": [
+    "t",
+    "n"
+   ],
+   "fields": [
+    {
+     "key": "qyid",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "fylxIdList",
+     "fromArg": null,
+     "argName": "r"
+    }
+   ]
+  },
+  {
+   "name": "autoSetZtkm",
+   "verb": "GET",
+   "controller": "gzKm",
+   "fn": "autoSetJtkm",
+   "argCount": 3,
+   "args": [
+    "t",
+    "n",
+    "r"
+   ],
+   "fields": [
+    {
+     "key": "qyid",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "fylxIdList",
+     "fromArg": 2,
+     "argName": "r"
+    }
+   ]
+  },
+  {
+   "name": "autoSetZtkm",
+   "verb": "POST",
+   "controller": "gzKm",
+   "fn": "autoSetJtkm",
+   "argCount": 3,
+   "args": [
+    "t",
+    "n",
+    "r"
+   ],
+   "fields": [
+    {
+     "key": "qyid",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "fylxIdList",
+     "fromArg": 2,
+     "argName": "r"
+    }
+   ]
+  },
+  {
+   "name": "batchDelWjgzmx",
+   "verb": "GET",
+   "controller": "gzWj",
+   "fn": "batchDelWjgzmx",
+   "argCount": 1,
+   "args": [
+    "t"
+   ],
+   "fields": [
+    {
+     "key": "idList",
+     "fromArg": 0,
+     "argName": "t"
+    }
+   ]
+  },
+  {
+   "name": "batchDelWjgzmx",
+   "verb": "POST",
+   "controller": "gzWj",
+   "fn": "batchDelWjgzmx",
+   "argCount": 1,
+   "args": [
+    "t"
+   ],
+   "fields": [
+    {
+     "key": "idList",
+     "fromArg": 0,
+     "argName": "t"
+    }
+   ]
+  },
+  {
+   "name": "batchDeleteGz",
+   "verb": "GET",
+   "controller": "gz",
+   "fn": "batchDeleteGz",
+   "argCount": 6,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o",
+    "i",
+    "s"
+   ],
+   "fields": [
+    {
+     "key": "idList",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "qyId",
+     "fromArg": 4,
+     "argName": "i"
+    }
+   ]
+  },
+  {
+   "name": "batchDeleteGz",
+   "verb": "POST",
+   "controller": "gz",
+   "fn": "batchDeleteGz",
+   "argCount": 6,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o",
+    "i",
+    "s"
+   ],
+   "fields": [
+    {
+     "key": "idList",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "qyId",
+     "fromArg": 4,
+     "argName": "i"
+    }
+   ]
+  },
+  {
+   "name": "checkArea4SocialSecurity",
+   "verb": "GET",
+   "controller": "gzWj",
+   "fn": "checkFjmsdExist",
+   "argCount": 1,
+   "args": [
+    "t"
+   ],
+   "fields": [
+    {
+     "key": "qyid",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": null,
+     "argName": "n"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": null,
+     "argName": "r"
+    }
+   ]
+  },
+  {
+   "name": "checkFjmsdExist",
+   "verb": "GET",
+   "controller": "gzWj",
+   "fn": "checkFjmsdExist",
+   "argCount": 3,
+   "args": [
+    "t",
+    "n",
+    "r"
+   ],
+   "fields": [
+    {
+     "key": "qyid",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 2,
+     "argName": "r"
+    }
+   ]
+  },
+  {
+   "name": "checkGzForQs",
+   "verb": "POST",
+   "controller": "salary",
+   "fn": "checkKmtj",
+   "argCount": 2,
+   "args": [
+    "t",
+    "n"
+   ],
+   "fields": [
+    {
+     "key": "qyid",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "xctjid",
+     "fromArg": null,
+     "argName": "r"
+    },
+    {
+     "key": "xclxid",
+     "fromArg": null,
+     "argName": "o"
+    }
+   ]
+  },
+  {
+   "name": "checkKmtj",
+   "verb": "GET",
+   "controller": "salary",
+   "fn": "checkKmtj",
+   "argCount": 4,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o"
+   ],
+   "fields": [
+    {
+     "key": "qyid",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "xctjid",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "xclxid",
+     "fromArg": 3,
+     "argName": "o"
+    }
+   ]
+  },
+  {
+   "name": "checkKmtj",
+   "verb": "POST",
+   "controller": "salary",
+   "fn": "checkKmtj",
+   "argCount": 4,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o"
+   ],
+   "fields": [
+    {
+     "key": "qyid",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "xctjid",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "xclxid",
+     "fromArg": 3,
+     "argName": "o"
+    }
+   ]
+  },
+  {
+   "name": "checkXcExistedByRy",
+   "verb": "GET",
+   "controller": "ry",
+   "fn": "queryById",
+   "argCount": 4,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o"
+   ],
+   "fields": [
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "ryid",
+     "fromArg": 3,
+     "argName": "o"
+    },
+    {
+     "key": "qyid",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "qyId",
+     "fromArg": 0,
+     "argName": "t"
+    }
+   ]
+  },
+  {
+   "name": "checkXcExistedByRy",
+   "verb": "POST",
+   "controller": "ry",
+   "fn": "queryById",
+   "argCount": 4,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o"
+   ],
+   "fields": [
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "ryid",
+     "fromArg": 3,
+     "argName": "o"
+    },
+    {
+     "key": "qyid",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "qyId",
+     "fromArg": 0,
+     "argName": "t"
+    }
+   ]
+  },
+  {
+   "name": "checkXcIsExist",
+   "verb": "GET",
+   "controller": "salary",
+   "fn": "checkLastXcIsExist",
+   "argCount": 5,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o",
+    "i"
+   ],
+   "fields": [
+    {
+     "key": "qyid",
+     "fromArg": 4,
+     "argName": "i"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "xclxid",
+     "fromArg": 3,
+     "argName": "o"
+    }
+   ]
+  },
+  {
+   "name": "chkB4QsGzInfo",
+   "verb": "GET",
+   "controller": "ry",
+   "fn": "chkCanDelRy",
+   "argCount": 3,
+   "args": [
+    "t",
+    "n",
+    "r"
+   ],
+   "fields": [
+    {
+     "key": "qyid",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "ryIdList",
+     "fromArg": null,
+     "argName": "e"
+    }
+   ]
+  },
+  {
+   "name": "chkB4QsGzInfo",
+   "verb": "POST",
+   "controller": "ry",
+   "fn": "chkCanDelRy",
+   "argCount": 3,
+   "args": [
+    "t",
+    "n",
+    "r"
+   ],
+   "fields": [
+    {
+     "key": "qyid",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "ryIdList",
+     "fromArg": null,
+     "argName": "e"
+    }
+   ]
+  },
+  {
+   "name": "chkCanDelRy",
+   "verb": "GET",
+   "controller": "ry",
+   "fn": "chkCanDelRy",
+   "argCount": 4,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o"
+   ],
+   "fields": [
+    {
+     "key": "qyid",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "ryIdList",
+     "fromArg": null,
+     "argName": "e"
+    }
+   ]
+  },
+  {
+   "name": "chkCanDelRy",
+   "verb": "POST",
+   "controller": "gzKm",
+   "fn": "chkCustomFylxUsed",
+   "argCount": 4,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o"
+   ],
+   "fields": [
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "fylxmc",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 3,
+     "argName": "o"
+    },
+    {
+     "key": "qyid",
+     "fromArg": null,
+     "argName": "i"
+    }
+   ]
+  },
+  {
+   "name": "chkCustomFylxUsed",
+   "verb": "GET",
+   "controller": "gzKm",
+   "fn": "chkCustomFylxUsed",
+   "argCount": 5,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o",
+    "i"
+   ],
+   "fields": [
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "fylxmc",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 3,
+     "argName": "o"
+    },
+    {
+     "key": "qyid",
+     "fromArg": 4,
+     "argName": "i"
+    }
+   ]
+  },
+  {
+   "name": "chkJwRyInfo",
+   "verb": "GET",
+   "controller": "ry",
+   "fn": "chkJwRyInfo",
+   "argCount": 4,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o"
+   ],
+   "fields": [
+    {
+     "key": "qyid",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "type",
+     "fromArg": 3,
+     "argName": "o"
+    }
+   ]
+  },
+  {
+   "name": "chkJwRyInfo",
+   "verb": "POST",
+   "controller": "ry",
+   "fn": "chkJwRyInfo",
+   "argCount": 4,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o"
+   ],
+   "fields": [
+    {
+     "key": "qyid",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "type",
+     "fromArg": 3,
+     "argName": "o"
+    }
+   ]
+  },
+  {
+   "name": "chkKmPzCreate",
+   "verb": "GET",
+   "controller": "gzXctjb",
+   "fn": "chkKmPzCreate",
+   "argCount": 3,
+   "args": [
+    "t",
+    "n",
+    "r"
+   ],
+   "fields": [
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "qyid",
+     "fromArg": null,
+     "argName": "o"
+    }
+   ]
+  },
+  {
+   "name": "chkKmPzCreate",
+   "verb": "POST",
+   "controller": "gzXctjb",
+   "fn": "chkKmPzCreate",
+   "argCount": 4,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o"
+   ],
+   "fields": [
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "qyid",
+     "fromArg": 3,
+     "argName": "o"
+    }
+   ]
+  },
+  {
+   "name": "chkRySyncXc",
+   "verb": "GET",
+   "controller": "salary",
+   "fn": "chkRySyncXc",
+   "argCount": 4,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o"
+   ],
+   "fields": [
+    {
+     "key": "qyid",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "useType",
+     "fromArg": 3,
+     "argName": "o"
+    }
+   ]
+  },
+  {
+   "name": "chkRySyncXc",
+   "verb": "POST",
+   "controller": "salary",
+   "fn": "chkRySyncXc",
+   "argCount": 4,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o"
+   ],
+   "fields": [
+    {
+     "key": "qyid",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "useType",
+     "fromArg": 3,
+     "argName": "o"
+    }
+   ]
+  },
+  {
+   "name": "copyXctjb",
+   "verb": "GET",
+   "controller": "gzXctjb",
+   "fn": "copyXctjb",
+   "argCount": 9,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o",
+    "i",
+    "s",
+    "l",
+    "a",
+    "c"
+   ],
+   "fields": [
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "xclxid",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 3,
+     "argName": "o"
+    },
+    {
+     "key": "fzrqFrom",
+     "fromArg": 4,
+     "argName": "i"
+    },
+    {
+     "key": "fzrqTo",
+     "fromArg": 5,
+     "argName": "s"
+    },
+    {
+     "key": "nsqxfs",
+     "fromArg": 6,
+     "argName": "l"
+    },
+    {
+     "key": "xcssqq",
+     "fromArg": 7,
+     "argName": "a"
+    },
+    {
+     "key": "xcssqz",
+     "fromArg": null,
+     "argName": "d"
+    },
+    {
+     "key": "qyid",
+     "fromArg": 8,
+     "argName": "c"
+    },
+    {
+     "key": "zffs",
+     "fromArg": null,
+     "argName": "u"
+    },
+    {
+     "key": "yhzhId",
+     "fromArg": null,
+     "argName": "f"
+    }
+   ]
+  },
+  {
+   "name": "copyXctjb",
+   "verb": "POST",
+   "controller": "gzXctjb",
+   "fn": "copyXctjb",
+   "argCount": 12,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o",
+    "i",
+    "s",
+    "l",
+    "a",
+    "d",
+    "c",
+    "u",
+    "f"
+   ],
+   "fields": [
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "xclxid",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 3,
+     "argName": "o"
+    },
+    {
+     "key": "fzrqFrom",
+     "fromArg": 4,
+     "argName": "i"
+    },
+    {
+     "key": "fzrqTo",
+     "fromArg": 5,
+     "argName": "s"
+    },
+    {
+     "key": "nsqxfs",
+     "fromArg": 6,
+     "argName": "l"
+    },
+    {
+     "key": "xcssqq",
+     "fromArg": 7,
+     "argName": "a"
+    },
+    {
+     "key": "xcssqz",
+     "fromArg": 8,
+     "argName": "d"
+    },
+    {
+     "key": "qyid",
+     "fromArg": 9,
+     "argName": "c"
+    },
+    {
+     "key": "zffs",
+     "fromArg": 10,
+     "argName": "u"
+    },
+    {
+     "key": "yhzhId",
+     "fromArg": 11,
+     "argName": "f"
+    }
+   ]
+  },
+  {
+   "name": "deleteCustomFylx",
+   "verb": "POST",
+   "controller": "gzKm",
+   "fn": "deleteFylx",
+   "argCount": 1,
+   "args": [
+    "t"
+   ],
+   "fields": [
+    {
+     "key": "qyid",
+     "fromArg": null,
+     "argName": "n"
+    },
+    {
+     "key": "fylxId",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": null,
+     "argName": "r"
+    }
+   ]
+  },
+  {
+   "name": "deleteFylx",
+   "verb": "GET",
+   "controller": "gzKm",
+   "fn": "deleteFylx",
+   "argCount": 3,
+   "args": [
+    "t",
+    "n",
+    "r"
+   ],
+   "fields": [
+    {
+     "key": "qyid",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "fylxId",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 2,
+     "argName": "r"
+    }
+   ]
+  },
+  {
+   "name": "deleteFylx",
+   "verb": "POST",
+   "controller": "gzKm",
+   "fn": "deleteFylx",
+   "argCount": 3,
+   "args": [
+    "t",
+    "n",
+    "r"
+   ],
+   "fields": [
+    {
+     "key": "qyid",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "fylxId",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 2,
+     "argName": "r"
+    }
+   ]
+  },
+  {
+   "name": "deleteLwbcmxBatch",
+   "verb": "GET",
+   "controller": "gzLwbc",
+   "fn": "deleteLwbcmxBatch",
+   "argCount": 4,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o"
+   ],
+   "fields": [
+    {
+     "key": "idList",
+     "fromArg": 3,
+     "argName": "o"
+    }
+   ]
+  },
+  {
+   "name": "deleteLwbcmxBatch",
+   "verb": "POST",
+   "controller": "gzLwbc",
+   "fn": "deleteLwbcmxBatch",
+   "argCount": 4,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o"
+   ],
+   "fields": [
+    {
+     "key": "idList",
+     "fromArg": 3,
+     "argName": "o"
+    }
+   ]
+  },
+  {
+   "name": "deleteNzjmx",
+   "verb": "POST",
+   "controller": "ry",
+   "fn": "deleteRys",
+   "argCount": 1,
+   "args": [
+    "t"
+   ],
+   "fields": [
+    {
+     "key": "idList",
+     "fromArg": null,
+     "argName": "e"
+    },
+    {
+     "key": "qyId",
+     "fromArg": null,
+     "argName": "n"
+    }
+   ]
+  },
+  {
+   "name": "deleteRys",
+   "verb": "GET",
+   "controller": "ry",
+   "fn": "deleteRys",
+   "argCount": 1,
+   "args": [
+    "t"
+   ],
+   "fields": [
+    {
+     "key": "idList",
+     "fromArg": null,
+     "argName": "e"
+    },
+    {
+     "key": "qyId",
+     "fromArg": null,
+     "argName": "n"
+    }
+   ]
+  },
+  {
+   "name": "deleteRys",
+   "verb": "POST",
+   "controller": "ry",
+   "fn": "deleteRys",
+   "argCount": 2,
+   "args": [
+    "t",
+    "n"
+   ],
+   "fields": [
+    {
+     "key": "idList",
+     "fromArg": null,
+     "argName": "e"
+    },
+    {
+     "key": "qyId",
+     "fromArg": 1,
+     "argName": "n"
+    }
+   ]
+  },
+  {
+   "name": "deleteXctjb",
+   "verb": "POST",
+   "controller": "export",
+   "fn": "zcgzExport",
+   "argCount": 5,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o",
+    "i"
+   ],
+   "fields": [
+    {
+     "key": "companyName",
+     "fromArg": null,
+     "argName": "l"
+    },
+    {
+     "key": "yhId",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 3,
+     "argName": "o"
+    },
+    {
+     "key": "xctjid",
+     "fromArg": null,
+     "argName": "s"
+    }
+   ]
+  },
+  {
+   "name": "exportExcel",
+   "verb": "GET",
+   "controller": "export",
+   "fn": "zcgzExport",
+   "argCount": 7,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o",
+    "i",
+    "s",
+    "l"
+   ],
+   "fields": [
+    {
+     "key": "companyName",
+     "fromArg": 6,
+     "argName": "l"
+    },
+    {
+     "key": "yhId",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 3,
+     "argName": "o"
+    },
+    {
+     "key": "xctjid",
+     "fromArg": 5,
+     "argName": "s"
+    }
+   ]
+  },
+  {
+   "name": "getAllGjhdqdm",
+   "verb": "POST",
+   "controller": "ztkm",
+   "fn": "selectLastlevelKm",
+   "argCount": 0,
+   "args": [],
+   "fields": [
+    {
+     "key": "ztdm",
+     "fromArg": null,
+     "argName": "t"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": null,
+     "argName": "n"
+    }
+   ]
+  },
+  {
+   "name": "getAllMjkm",
+   "verb": "GET",
+   "controller": "ztkm",
+   "fn": "selectLastlevelKm",
+   "argCount": 2,
+   "args": [
+    "t",
+    "n"
+   ],
+   "fields": [
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    }
+   ]
+  },
+  {
+   "name": "getAllMjkm",
+   "verb": "POST",
+   "controller": "ztkm",
+   "fn": "selectLastlevelKm",
+   "argCount": 2,
+   "args": [
+    "t",
+    "n"
+   ],
+   "fields": [
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    }
+   ]
+  },
+  {
+   "name": "getCheckRptStatus",
+   "verb": "GET",
+   "controller": "salary",
+   "fn": "getCheckRptStatus",
+   "argCount": 5,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o",
+    "i"
+   ],
+   "fields": [
+    {
+     "key": "qyid",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 3,
+     "argName": "o"
+    },
+    {
+     "key": "type",
+     "fromArg": 4,
+     "argName": "i"
+    }
+   ]
+  },
+  {
+   "name": "getCheckRptStatus",
+   "verb": "POST",
+   "controller": "salary",
+   "fn": "getCheckRptStatus",
+   "argCount": 5,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o",
+    "i"
+   ],
+   "fields": [
+    {
+     "key": "qyid",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 3,
+     "argName": "o"
+    },
+    {
+     "key": "type",
+     "fromArg": 4,
+     "argName": "i"
+    }
+   ]
+  },
+  {
+   "name": "getFuckingPeople",
+   "verb": "GET",
+   "controller": "salary",
+   "fn": "queryRyList",
+   "argCount": 6,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o",
+    "i",
+    "s"
+   ],
+   "fields": [
+    {
+     "key": "kjnd",
+     "fromArg": 4,
+     "argName": "i"
+    },
+    {
+     "key": "qyid",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 5,
+     "argName": "s"
+    },
+    {
+     "key": "xclxid",
+     "fromArg": 3,
+     "argName": "o"
+    },
+    {
+     "key": "ryIdList",
+     "fromArg": 0,
+     "argName": "t"
+    }
+   ]
+  },
+  {
+   "name": "getFuckingPeople",
+   "verb": "POST",
+   "controller": "salary",
+   "fn": "queryRyList",
+   "argCount": 6,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o",
+    "i",
+    "s"
+   ],
+   "fields": [
+    {
+     "key": "kjnd",
+     "fromArg": 4,
+     "argName": "i"
+    },
+    {
+     "key": "qyid",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 5,
+     "argName": "s"
+    },
+    {
+     "key": "xclxid",
+     "fromArg": 3,
+     "argName": "o"
+    },
+    {
+     "key": "ryIdList",
+     "fromArg": 0,
+     "argName": "t"
+    }
+   ]
+  },
+  {
+   "name": "getGrscjysdForSh",
+   "verb": "GET",
+   "controller": "gzGrscjysd",
+   "fn": "getGrscjysdForShByRy",
+   "argCount": 5,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o",
+    "i"
+   ],
+   "fields": [
+    {
+     "key": "qyid",
+     "fromArg": 3,
+     "argName": "o"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "xclxid",
+     "fromArg": 4,
+     "argName": "i"
+    },
+    {
+     "key": "ryIdList",
+     "fromArg": 2,
+     "argName": "r"
+    }
+   ]
+  },
+  {
+   "name": "getGrscjysdForSh",
+   "verb": "POST",
+   "controller": "gzGrscjysd",
+   "fn": "getGrscjysdForShByRy",
+   "argCount": 5,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o",
+    "i"
+   ],
+   "fields": [
+    {
+     "key": "qyid",
+     "fromArg": 3,
+     "argName": "o"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "xclxid",
+     "fromArg": 4,
+     "argName": "i"
+    },
+    {
+     "key": "ryIdList",
+     "fromArg": 2,
+     "argName": "r"
+    }
+   ]
+  },
+  {
+   "name": "getGzSbbdViewList",
+   "verb": "GET",
+   "controller": "gzSb",
+   "fn": "getGzSbbdViewList",
+   "argCount": 3,
+   "args": [
+    "t",
+    "n",
+    "r"
+   ],
+   "fields": [
+    {
+     "key": "kjnd",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "xzqhid",
+     "fromArg": 2,
+     "argName": "r"
+    }
+   ]
+  },
+  {
+   "name": "getGzSbbdViewList",
+   "verb": "POST",
+   "controller": "gzSb",
+   "fn": "getGzSbbdViewList",
+   "argCount": 3,
+   "args": [
+    "t",
+    "n",
+    "r"
+   ],
+   "fields": [
+    {
+     "key": "kjnd",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "xzqhid",
+     "fromArg": 2,
+     "argName": "r"
+    }
+   ]
+  },
+  {
+   "name": "getGzSbmxInfo",
+   "verb": "POST",
+   "controller": "gzSb",
+   "fn": "querySbmx",
+   "argCount": 4,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o"
+   ],
+   "fields": [
+    {
+     "key": "kjnd",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "ztdm",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "qyid",
+     "fromArg": 3,
+     "argName": "o"
+    },
+    {
+     "key": "condition",
+     "fromArg": null,
+     "argName": "i"
+    },
+    {
+     "key": "page",
+     "fromArg": null,
+     "argName": "s"
+    },
+    {
+     "key": "size",
+     "fromArg": null,
+     "argName": "l"
+    }
+   ]
+  },
+  {
+   "name": "getGzSbmxInfoPagination",
+   "verb": "GET",
+   "controller": "gzSb",
+   "fn": "querySbmx",
+   "argCount": 7,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o",
+    "i",
+    "s",
+    "l"
+   ],
+   "fields": [
+    {
+     "key": "kjnd",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "ztdm",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "qyid",
+     "fromArg": 3,
+     "argName": "o"
+    },
+    {
+     "key": "condition",
+     "fromArg": 4,
+     "argName": "i"
+    },
+    {
+     "key": "page",
+     "fromArg": 5,
+     "argName": "s"
+    },
+    {
+     "key": "size",
+     "fromArg": 6,
+     "argName": "l"
+    }
+   ]
+  },
+  {
+   "name": "getGzSbsxmrzList",
+   "verb": "GET",
+   "controller": "gzSb",
+   "fn": "getGzSbsxmrzList",
+   "argCount": 3,
+   "args": [
+    "t",
+    "n",
+    "r"
+   ],
+   "fields": [
+    {
+     "key": "kjnd",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "xzqhid",
+     "fromArg": 2,
+     "argName": "r"
+    }
+   ]
+  },
+  {
+   "name": "getGzSbsxmrzList",
+   "verb": "POST",
+   "controller": "gzSb",
+   "fn": "getGzSbsxmrzList",
+   "argCount": 3,
+   "args": [
+    "t",
+    "n",
+    "r"
+   ],
+   "fields": [
+    {
+     "key": "kjnd",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "xzqhid",
+     "fromArg": 2,
+     "argName": "r"
+    }
+   ]
+  },
+  {
+   "name": "getGzSbsybtViewList",
+   "verb": "GET",
+   "controller": "gzSb",
+   "fn": "getGzSbsybtViewList",
+   "argCount": 3,
+   "args": [
+    "t",
+    "n",
+    "r"
+   ],
+   "fields": [
+    {
+     "key": "kjnd",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "xzqhid",
+     "fromArg": 2,
+     "argName": "r"
+    }
+   ]
+  },
+  {
+   "name": "getGzSbsybtViewList",
+   "verb": "POST",
+   "controller": "gzSb",
+   "fn": "getGzSbsybtViewList",
+   "argCount": 3,
+   "args": [
+    "t",
+    "n",
+    "r"
+   ],
+   "fields": [
+    {
+     "key": "kjnd",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "xzqhid",
+     "fromArg": 2,
+     "argName": "r"
+    }
+   ]
+  },
+  {
+   "name": "getGzWjgzmxList",
+   "verb": "POST",
+   "controller": "gzXctjb",
+   "fn": "getGzXcList",
+   "argCount": 2,
+   "args": [
+    "t",
+    "n"
+   ],
+   "fields": [
+    {
+     "key": "qyid",
+     "fromArg": null,
+     "argName": "o"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": null,
+     "argName": "r"
+    }
+   ]
+  },
+  {
+   "name": "getGzXcList",
+   "verb": "GET",
+   "controller": "gzXctjb",
+   "fn": "getGzXcList",
+   "argCount": 4,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o"
+   ],
+   "fields": [
+    {
+     "key": "qyid",
+     "fromArg": 3,
+     "argName": "o"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 2,
+     "argName": "r"
+    }
+   ]
+  },
+  {
+   "name": "getGzXcList",
+   "verb": "POST",
+   "controller": "gzXctjb",
+   "fn": "getGzXcList",
+   "argCount": 4,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o"
+   ],
+   "fields": [
+    {
+     "key": "qyid",
+     "fromArg": 3,
+     "argName": "o"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 2,
+     "argName": "r"
+    }
+   ]
+  },
+  {
+   "name": "getGzmx",
+   "verb": "POST",
+   "controller": "gzKm",
+   "fn": "getJtkm",
+   "argCount": 2,
+   "args": [
+    "t",
+    "n"
+   ],
+   "fields": [
+    {
+     "key": "qyId",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "gzkmxz",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": null,
+     "argName": "r"
+    }
+   ]
+  },
+  {
+   "name": "getJtkm",
+   "verb": "GET",
+   "controller": "gzKm",
+   "fn": "getJtkm",
+   "argCount": 2,
+   "args": [
+    "t",
+    "n"
+   ],
+   "fields": [
+    {
+     "key": "qyId",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "gzkmxz",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": null,
+     "argName": "r"
+    }
+   ]
+  },
+  {
+   "name": "getJtkm",
+   "verb": "POST",
+   "controller": "gzKm",
+   "fn": "getJtkm",
+   "argCount": 3,
+   "args": [
+    "t",
+    "n",
+    "r"
+   ],
+   "fields": [
+    {
+     "key": "qyId",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "gzkmxz",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 2,
+     "argName": "r"
+    }
+   ]
+  },
+  {
+   "name": "getLrzeFromKm",
+   "verb": "GET",
+   "controller": "gzGrscjysd",
+   "fn": "getSrzeFromKm",
+   "argCount": 3,
+   "args": [
+    "t",
+    "n",
+    "r"
+   ],
+   "fields": [
+    {
+     "key": "qyid",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 2,
+     "argName": "r"
+    }
+   ]
+  },
+  {
+   "name": "getRyxx",
+   "verb": "GET",
+   "controller": "gzCsh",
+   "fn": "getSalaryInitData",
+   "argCount": 4,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o"
+   ],
+   "fields": [
+    {
+     "key": "qyid",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 2,
+     "argName": "r"
+    }
+   ]
+  },
+  {
+   "name": "getRyxx",
+   "verb": "POST",
+   "controller": "gzCsh",
+   "fn": "getSalaryInitData",
+   "argCount": 4,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o"
+   ],
+   "fields": [
+    {
+     "key": "qyid",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 2,
+     "argName": "r"
+    }
+   ]
+  },
+  {
+   "name": "getSalaryInitData",
+   "verb": "GET",
+   "controller": "gzCsh",
+   "fn": "getSalaryInitData",
+   "argCount": 3,
+   "args": [
+    "t",
+    "n",
+    "r"
+   ],
+   "fields": [
+    {
+     "key": "qyid",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 2,
+     "argName": "r"
+    }
+   ]
+  },
+  {
+   "name": "queryByxctjid",
+   "verb": "POST",
+   "controller": "gz",
+   "fn": "sjcj",
+   "argCount": 2,
+   "args": [
+    "t",
+    "n"
+   ],
+   "fields": [
+    {
+     "key": "qyid",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": null,
+     "argName": "r"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": null,
+     "argName": "o"
+    }
+   ]
+  },
+  {
+   "name": "sendGscshTask",
+   "verb": "GET",
+   "controller": "gz",
+   "fn": "sjcj",
+   "argCount": 4,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o"
+   ],
+   "fields": [
+    {
+     "key": "qyid",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 3,
+     "argName": "o"
+    }
+   ]
+  },
+  {
+   "name": "selectRyxxx",
+   "verb": "GET",
+   "controller": "ry",
+   "fn": "queryById",
+   "argCount": 3,
+   "args": [
+    "t",
+    "n",
+    "r"
+   ],
+   "fields": [
+    {
+     "key": "isJN",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "ryId",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "qyId",
+     "fromArg": 0,
+     "argName": "t"
+    }
+   ]
+  },
+  {
+   "name": "selectRyxxx",
+   "verb": "POST",
+   "controller": "ry",
+   "fn": "queryById",
+   "argCount": 3,
+   "args": [
+    "t",
+    "n",
+    "r"
+   ],
+   "fields": [
+    {
+     "key": "isJN",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "ryId",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "qyId",
+     "fromArg": 0,
+     "argName": "t"
+    }
+   ]
+  },
+  {
+   "name": "selectRyxxxNew",
+   "verb": "GET",
+   "controller": "ry",
+   "fn": "queryById",
+   "argCount": 5,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o",
+    "i"
+   ],
+   "fields": [
+    {
+     "key": "isJN",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "ryId",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "qyId",
+     "fromArg": 0,
+     "argName": "t"
+    }
+   ]
+  },
+  {
+   "name": "selectRyxxxNew",
+   "verb": "POST",
+   "controller": "ry",
+   "fn": "queryById",
+   "argCount": 5,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o",
+    "i"
+   ],
+   "fields": [
+    {
+     "key": "isJN",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "ryId",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "qyId",
+     "fromArg": 0,
+     "argName": "t"
+    }
+   ]
+  },
+  {
+   "name": "fzPz",
+   "verb": "POST",
+   "controller": "voucherAdvance",
+   "fn": "queryNotSelectedKjqjForFzPz",
+   "argCount": 1,
+   "args": [
+    "t"
+   ],
+   "fields": [
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": null,
+     "argName": "n"
+    }
+   ]
+  },
+  {
+   "name": "queryNotSelectedKjqjForFzPz",
+   "verb": "POST",
+   "controller": "voucherAdvance",
+   "fn": "queryNotSelectedKjqjForFzPz",
+   "argCount": 2,
+   "args": [
+    "t",
+    "n"
+   ],
+   "fields": [
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    }
+   ]
+  },
+  {
+   "name": "getAllCheckResult",
+   "verb": "POST",
+   "controller": "settlement",
+   "fn": "getAllCheckResult",
+   "argCount": 4,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o"
+   ],
+   "fields": [
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "nsrzgdm",
+     "fromArg": 3,
+     "argName": "o"
+    }
+   ]
+  },
+  {
+   "name": "queryAllFslData",
+   "verb": "GET",
+   "controller": "jzjy",
+   "fn": "queryAllFslData",
+   "argCount": 3,
+   "args": [
+    "t",
+    "n",
+    "r"
+   ],
+   "fields": [
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    }
+   ]
+  },
+  {
+   "name": "queryAllFslData",
+   "verb": "POST",
+   "controller": "jzjy",
+   "fn": "queryAllFslData",
+   "argCount": 3,
+   "args": [
+    "t",
+    "n",
+    "r"
+   ],
+   "fields": [
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    }
+   ]
+  },
+  {
+   "name": "querySdsfslData",
+   "verb": "GET",
+   "controller": "jzjy",
+   "fn": "queryWarningPercent",
+   "argCount": 3,
+   "args": [
+    "t",
+    "n",
+    "r"
+   ],
+   "fields": [
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    }
+   ]
+  },
+  {
+   "name": "querySdsfslData",
+   "verb": "POST",
+   "controller": "jzjy",
+   "fn": "queryWarningPercent",
+   "argCount": 3,
+   "args": [
+    "t",
+    "n",
+    "r"
+   ],
+   "fields": [
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    }
+   ]
+  },
+  {
+   "name": "queryWarningPercent",
+   "verb": "GET",
+   "controller": "jzjy",
+   "fn": "queryWarningPercent",
+   "argCount": 3,
+   "args": [
+    "t",
+    "n",
+    "r"
+   ],
+   "fields": [
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    }
+   ]
+  },
+  {
+   "name": "queryZzsfslData",
+   "verb": "POST",
+   "controller": "jzjy",
+   "fn": "saveSr",
+   "argCount": 3,
+   "args": [
+    "t",
+    "n",
+    "r"
+   ],
+   "fields": [
+    {
+     "key": "fpsrdybList",
+     "fromArg": 0,
+     "argName": "t"
+    }
+   ]
+  },
+  {
+   "name": "saveSr",
+   "verb": "GET",
+   "controller": "jzjy",
+   "fn": "saveSr",
+   "argCount": 1,
+   "args": [
+    "t"
+   ],
+   "fields": [
+    {
+     "key": "fpsrdybList",
+     "fromArg": 0,
+     "argName": "t"
+    }
+   ]
+  },
+  {
+   "name": "saveSr",
+   "verb": "POST",
+   "controller": "jzjy",
+   "fn": "saveSr",
+   "argCount": 1,
+   "args": [
+    "t"
+   ],
+   "fields": [
+    {
+     "key": "fpsrdybList",
+     "fromArg": 0,
+     "argName": "t"
+    }
+   ]
+  },
+  {
+   "name": "saveWarningPercent",
+   "verb": "POST",
+   "controller": "voucherSort",
+   "fn": "sortByType",
+   "argCount": 1,
+   "args": [
+    "t"
+   ],
+   "fields": [
+    {
+     "key": "kjnd",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": null,
+     "argName": "n"
+    },
+    {
+     "key": "ztdm",
+     "fromArg": null,
+     "argName": "r"
+    },
+    {
+     "key": "type",
+     "fromArg": null,
+     "argName": "o"
+    }
+   ]
+  },
+  {
+   "name": "sortPzList",
+   "verb": "GET",
+   "controller": "voucherSort",
+   "fn": "sortByType",
+   "argCount": 0,
+   "args": [],
+   "fields": [
+    {
+     "key": "kjnd",
+     "fromArg": null,
+     "argName": "t"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": null,
+     "argName": "n"
+    },
+    {
+     "key": "ztdm",
+     "fromArg": null,
+     "argName": "r"
+    },
+    {
+     "key": "type",
+     "fromArg": null,
+     "argName": "o"
+    }
+   ]
+  },
+  {
+   "name": "sortPzList",
+   "verb": "POST",
+   "controller": "voucherSort",
+   "fn": "sortByType",
+   "argCount": 4,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o"
+   ],
+   "fields": [
+    {
+     "key": "kjnd",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "ztdm",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "type",
+     "fromArg": 3,
+     "argName": "o"
+    }
+   ]
+  },
+  {
+   "name": "updateFslData",
+   "verb": "GET",
+   "controller": "jzjy",
+   "fn": "updateFslData",
+   "argCount": 2,
+   "args": [
+    "t",
+    "n"
+   ],
+   "fields": [
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "sflData",
+     "fromArg": 1,
+     "argName": "n"
+    }
+   ]
+  },
+  {
+   "name": "updateFslData",
+   "verb": "POST",
+   "controller": "jzjy",
+   "fn": "updateFslData",
+   "argCount": 2,
+   "args": [
+    "t",
+    "n"
+   ],
+   "fields": [
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "sflData",
+     "fromArg": 1,
+     "argName": "n"
+    }
+   ]
+  },
+  {
+   "name": "updateJzjyYssdl",
+   "verb": "GET",
+   "controller": "salary",
+   "fn": "queryZtForShow",
+   "argCount": 1,
+   "args": [
+    "t"
+   ],
+   "fields": [
+    {
+     "key": "qyid",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": null,
+     "argName": "n"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": null,
+     "argName": "r"
+    }
+   ]
+  },
+  {
+   "name": "updateJzjyYssdl",
+   "verb": "POST",
+   "controller": "salary",
+   "fn": "queryZtForShow",
+   "argCount": 1,
+   "args": [
+    "t"
+   ],
+   "fields": [
+    {
+     "key": "qyid",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": null,
+     "argName": "n"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": null,
+     "argName": "r"
+    }
+   ]
+  },
+  {
+   "name": "audit",
+   "verb": "POST",
+   "controller": "bookeeping",
+   "fn": "batchAddPz",
+   "argCount": 3,
+   "args": [
+    "t",
+    "n",
+    "r"
+   ],
+   "fields": [
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "qyid",
+     "fromArg": null,
+     "argName": "o"
+    }
+   ]
+  },
+  {
+   "name": "batchScpz",
+   "verb": "POST",
+   "controller": "bookeeping",
+   "fn": "batchAddPz",
+   "argCount": 4,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o"
+   ],
+   "fields": [
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "qyid",
+     "fromArg": 3,
+     "argName": "o"
+    }
+   ]
+  },
+  {
+   "name": "downloadImportPzMBEcxel",
+   "verb": "POST",
+   "controller": "export",
+   "fn": "pzExport",
+   "argCount": 4,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o"
+   ],
+   "fields": [
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "companyName",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 3,
+     "argName": "o"
+    },
+    {
+     "key": "kjqjEnd",
+     "fromArg": null,
+     "argName": "i"
+    },
+    {
+     "key": "kjqjStart",
+     "fromArg": null,
+     "argName": "s"
+    },
+    {
+     "key": "yhId",
+     "fromArg": null,
+     "argName": "l"
+    },
+    {
+     "key": "kmId",
+     "fromArg": null,
+     "argName": "a"
+    },
+    {
+     "key": "lshStart",
+     "fromArg": null,
+     "argName": "d"
+    },
+    {
+     "key": "lshEnd",
+     "fromArg": null,
+     "argName": "c"
+    },
+    {
+     "key": "jeEnd",
+     "fromArg": null,
+     "argName": "u"
+    },
+    {
+     "key": "jeStart",
+     "fromArg": null,
+     "argName": "f"
+    },
+    {
+     "key": "zt",
+     "fromArg": null,
+     "argName": "m"
+    },
+    {
+     "key": "kjndStart",
+     "fromArg": null,
+     "argName": "j"
+    },
+    {
+     "key": "kjndEnd",
+     "fromArg": null,
+     "argName": "z"
+    },
+    {
+     "key": "yhjc",
+     "fromArg": null,
+     "argName": "p"
+    },
+    {
+     "key": "ly",
+     "fromArg": null,
+     "argName": "y"
+    },
+    {
+     "key": "page",
+     "fromArg": null,
+     "argName": "k"
+    },
+    {
+     "key": "rows",
+     "fromArg": null,
+     "argName": "h"
+    }
+   ]
+  },
+  {
+   "name": "exportExcel",
+   "verb": "POST",
+   "controller": "export",
+   "fn": "pzExport",
+   "argCount": 19,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o",
+    "i",
+    "s",
+    "l",
+    "a",
+    "d",
+    "c",
+    "u",
+    "f",
+    "m",
+    "j",
+    "z",
+    "p",
+    "y",
+    "k",
+    "h"
+   ],
+   "fields": [
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "companyName",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 3,
+     "argName": "o"
+    },
+    {
+     "key": "kjqjEnd",
+     "fromArg": 4,
+     "argName": "i"
+    },
+    {
+     "key": "kjqjStart",
+     "fromArg": 5,
+     "argName": "s"
+    },
+    {
+     "key": "yhId",
+     "fromArg": 6,
+     "argName": "l"
+    },
+    {
+     "key": "kmId",
+     "fromArg": 7,
+     "argName": "a"
+    },
+    {
+     "key": "lshStart",
+     "fromArg": 8,
+     "argName": "d"
+    },
+    {
+     "key": "lshEnd",
+     "fromArg": 9,
+     "argName": "c"
+    },
+    {
+     "key": "jeEnd",
+     "fromArg": 10,
+     "argName": "u"
+    },
+    {
+     "key": "jeStart",
+     "fromArg": 11,
+     "argName": "f"
+    },
+    {
+     "key": "zt",
+     "fromArg": 12,
+     "argName": "m"
+    },
+    {
+     "key": "kjndStart",
+     "fromArg": 13,
+     "argName": "j"
+    },
+    {
+     "key": "kjndEnd",
+     "fromArg": 14,
+     "argName": "z"
+    },
+    {
+     "key": "yhjc",
+     "fromArg": 15,
+     "argName": "p"
+    },
+    {
+     "key": "ly",
+     "fromArg": 16,
+     "argName": "y"
+    },
+    {
+     "key": "page",
+     "fromArg": 17,
+     "argName": "k"
+    },
+    {
+     "key": "rows",
+     "fromArg": 18,
+     "argName": "h"
+    }
+   ]
+  },
+  {
+   "name": "getZtqjzt",
+   "verb": "POST",
+   "controller": "ztQjzt",
+   "fn": "queryQjzt",
+   "argCount": 3,
+   "args": [
+    "t",
+    "n",
+    "r"
+   ],
+   "fields": [
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 2,
+     "argName": "r"
+    }
+   ]
+  },
+  {
+   "name": "queryPzsAndFjs",
+   "verb": "POST",
+   "controller": "zhangMu",
+   "fn": "selectPzhz",
+   "argCount": 8,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o",
+    "i",
+    "s",
+    "l",
+    "a"
+   ],
+   "fields": [
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "startKjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "endKjnd",
+     "fromArg": 3,
+     "argName": "o"
+    },
+    {
+     "key": "startKjqj",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "endKjqj",
+     "fromArg": 4,
+     "argName": "i"
+    },
+    {
+     "key": "qskmcj",
+     "fromArg": 5,
+     "argName": "s"
+    },
+    {
+     "key": "jzkmcj",
+     "fromArg": 6,
+     "argName": "l"
+    },
+    {
+     "key": "searchKey",
+     "fromArg": 7,
+     "argName": "a"
+    }
+   ]
+  },
+  {
+   "name": "checkCanSwithKjnd",
+   "verb": "POST",
+   "controller": "ztZt",
+   "fn": "checkCanSwithKjnd",
+   "argCount": 3,
+   "args": [
+    "t",
+    "n",
+    "r"
+   ],
+   "fields": [
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "currentKjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "nextKjnd",
+     "fromArg": 2,
+     "argName": "r"
+    }
+   ]
+  },
+  {
+   "name": "deleteQMJZAndNzjzPz",
+   "verb": "GET",
+   "controller": "voucherQmJz",
+   "fn": "deleteQmjzPz",
+   "argCount": 3,
+   "args": [
+    "t",
+    "n",
+    "r"
+   ],
+   "fields": [
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 2,
+     "argName": "r"
+    }
+   ]
+  },
+  {
+   "name": "deleteQMJZAndNzjzPz",
+   "verb": "POST",
+   "controller": "voucherQmJz",
+   "fn": "deleteQmjzPz",
+   "argCount": 3,
+   "args": [
+    "t",
+    "n",
+    "r"
+   ],
+   "fields": [
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 2,
+     "argName": "r"
+    }
+   ]
+  },
+  {
+   "name": "deleteQMJZPz",
+   "verb": "POST",
+   "controller": "voucherQmJz",
+   "fn": "deleteQmjzPz",
+   "argCount": 3,
+   "args": [
+    "t",
+    "n",
+    "r"
+   ],
+   "fields": [
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 2,
+     "argName": "r"
+    }
+   ]
+  },
+  {
+   "name": "fjz",
+   "verb": "GET",
+   "controller": "ztQjzt",
+   "fn": "queryQjztList",
+   "argCount": 3,
+   "args": [
+    "t",
+    "n",
+    "r"
+   ],
+   "fields": [
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    }
+   ]
+  },
+  {
+   "name": "fjz",
+   "verb": "POST",
+   "controller": "ztQjzt",
+   "fn": "queryQjztList",
+   "argCount": 3,
+   "args": [
+    "t",
+    "n",
+    "r"
+   ],
+   "fields": [
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    }
+   ]
+  },
+  {
+   "name": "getKjndJzInfo",
+   "verb": "POST",
+   "controller": "ztQjzt",
+   "fn": "queryQjztList",
+   "argCount": 2,
+   "args": [
+    "t",
+    "n"
+   ],
+   "fields": [
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    }
+   ]
+  },
+  {
+   "name": "scjzpz",
+   "verb": "GET",
+   "controller": "voucherQmJz",
+   "fn": "scjzpz",
+   "argCount": 3,
+   "args": [
+    "t",
+    "n",
+    "r"
+   ],
+   "fields": [
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "sfhdsyjz",
+     "fromArg": null,
+     "argName": "o"
+    },
+    {
+     "key": "qyid",
+     "fromArg": null,
+     "argName": "i"
+    }
+   ]
+  },
+  {
+   "name": "scjzpz",
+   "verb": "POST",
+   "controller": "voucherQmJz",
+   "fn": "scjzpz",
+   "argCount": 5,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o",
+    "i"
+   ],
+   "fields": [
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "sfhdsyjz",
+     "fromArg": 3,
+     "argName": "o"
+    },
+    {
+     "key": "qyid",
+     "fromArg": 4,
+     "argName": "i"
+    }
+   ]
+  },
+  {
+   "name": "sfscjzpz1",
+   "verb": "POST",
+   "controller": "settlement",
+   "fn": "validateKqjz",
+   "argCount": 3,
+   "args": [
+    "t",
+    "n",
+    "r"
+   ],
+   "fields": [
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 2,
+     "argName": "r"
+    }
+   ]
+  },
+  {
+   "name": "validateKqjz",
+   "verb": "POST",
+   "controller": "settlement",
+   "fn": "validateKqjz",
+   "argCount": 3,
+   "args": [
+    "t",
+    "n",
+    "r"
+   ],
+   "fields": [
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 2,
+     "argName": "r"
+    }
+   ]
+  },
+  {
+   "name": "saveSjjtPz",
+   "verb": "POST",
+   "controller": "taxCalculation",
+   "fn": "saveSjjtPz",
+   "argCount": 4,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o"
+   ],
+   "fields": [
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "qyid",
+     "fromArg": 3,
+     "argName": "o"
+    }
+   ]
+  },
+  {
+   "name": "setUpisJjkcQy",
+   "verb": "GET",
+   "controller": "company",
+   "fn": "saveQyJjkc",
+   "argCount": 2,
+   "args": [
+    "t",
+    "n"
+   ],
+   "fields": [
+    {
+     "key": "companyId",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    }
+   ]
+  },
+  {
+   "name": "viewSjjtPz",
+   "verb": "POST",
+   "controller": "taxCalculation",
+   "fn": "viewSjjtPz",
+   "argCount": 4,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o"
+   ],
+   "fields": [
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "qyid",
+     "fromArg": 3,
+     "argName": "o"
+    }
+   ]
+  },
+  {
+   "name": "checkAllKmyeIsEqualToWbKmye",
+   "verb": "GET",
+   "controller": "cwcsh",
+   "fn": "completeCwcsh",
+   "argCount": 3,
+   "args": [
+    "t",
+    "n",
+    "r"
+   ],
+   "fields": [
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "isCwcsh",
+     "fromArg": null,
+     "argName": "o"
+    }
+   ]
+  },
+  {
+   "name": "checkAllKmyeIsEqualToWbKmye",
+   "verb": "POST",
+   "controller": "cwcsh",
+   "fn": "completeCwcsh",
+   "argCount": 4,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o"
+   ],
+   "fields": [
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "isCwcsh",
+     "fromArg": 3,
+     "argName": "o"
+    }
+   ]
+  },
+  {
+   "name": "checkKmyeIsEqualToWbKmye",
+   "verb": "POST",
+   "controller": "cwcsh",
+   "fn": "selectKmyeViewData",
+   "argCount": 4,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o"
+   ],
+   "fields": [
+    {
+     "key": "id",
+     "fromArg": null,
+     "argName": "l"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    }
+   ]
+  },
+  {
+   "name": "getKmyeViewData",
+   "verb": "GET",
+   "controller": "cwcsh",
+   "fn": "selectKmyeViewData",
+   "argCount": 7,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o",
+    "i",
+    "s",
+    "l"
+   ],
+   "fields": [
+    {
+     "key": "id",
+     "fromArg": 6,
+     "argName": "l"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    }
+   ]
+  },
+  {
+   "name": "getKmyeViewData",
+   "verb": "POST",
+   "controller": "cwcsh",
+   "fn": "selectKmyeViewData",
+   "argCount": 7,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o",
+    "i",
+    "s",
+    "l"
+   ],
+   "fields": [
+    {
+     "key": "id",
+     "fromArg": 6,
+     "argName": "l"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    }
+   ]
+  },
+  {
+   "name": "saveCsKmye",
+   "verb": "POST",
+   "controller": "cwcsh",
+   "fn": "updateKmyeAndWbkmye",
+   "argCount": 4,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o"
+   ],
+   "fields": [
+    {
+     "key": "kmye",
+     "fromArg": 3,
+     "argName": "o"
+    },
+    {
+     "key": "wbkmyeList",
+     "fromArg": 3,
+     "argName": "o"
+    },
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    }
+   ]
+  },
+  {
+   "name": "sendQyqym",
+   "verb": "GET",
+   "controller": "company",
+   "fn": "startCompany",
+   "argCount": 3,
+   "args": [
+    "t",
+    "n",
+    "r"
+   ],
+   "fields": [
+    {
+     "key": "companyIds",
+     "fromArg": 0,
+     "argName": "t"
+    }
+   ]
+  },
+  {
+   "name": "sendQyqym",
+   "verb": "POST",
+   "controller": "company",
+   "fn": "startCompany",
+   "argCount": 3,
+   "args": [
+    "t",
+    "n",
+    "r"
+   ],
+   "fields": [
+    {
+     "key": "companyIds",
+     "fromArg": 0,
+     "argName": "t"
+    }
+   ]
+  },
+  {
+   "name": "startQy",
+   "verb": "GET",
+   "controller": "company",
+   "fn": "startCompany",
+   "argCount": 1,
+   "args": [
+    "t"
+   ],
+   "fields": [
+    {
+     "key": "companyIds",
+     "fromArg": 0,
+     "argName": "t"
+    }
+   ]
+  },
+  {
+   "name": "startQy",
+   "verb": "POST",
+   "controller": "company",
+   "fn": "startCompany",
+   "argCount": 1,
+   "args": [
+    "t"
+   ],
+   "fields": [
+    {
+     "key": "companyIds",
+     "fromArg": 0,
+     "argName": "t"
+    }
+   ]
+  },
+  {
+   "name": "stopQy",
+   "verb": "GET",
+   "controller": "company",
+   "fn": "stopCompany",
+   "argCount": 3,
+   "args": [
+    "t",
+    "n",
+    "r"
+   ],
+   "fields": [
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "stopReason",
+     "fromArg": null,
+     "argName": "o"
+    }
+   ]
+  },
+  {
+   "name": "stopQy",
+   "verb": "POST",
+   "controller": "company",
+   "fn": "stopCompany",
+   "argCount": 4,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o"
+   ],
+   "fields": [
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "stopReason",
+     "fromArg": 3,
+     "argName": "o"
+    }
+   ]
+  },
+  {
+   "name": "updateXjll",
+   "verb": "POST",
+   "controller": "cwcsh",
+   "fn": "updateCsXjll",
+   "argCount": 9,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o",
+    "i",
+    "s",
+    "l",
+    "a",
+    "c"
+   ],
+   "fields": [
+    {
+     "key": "hc",
+     "fromArg": 5,
+     "argName": "s"
+    },
+    {
+     "key": "id",
+     "fromArg": 6,
+     "argName": "l"
+    },
+    {
+     "key": "value",
+     "fromArg": 7,
+     "argName": "a"
+    },
+    {
+     "key": "wzbm",
+     "fromArg": 3,
+     "argName": "o"
+    },
+    {
+     "key": "xmmc",
+     "fromArg": 8,
+     "argName": "c"
+    },
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    }
+   ]
+  },
+  {
+   "name": "sfglExport",
+   "verb": "POST",
+   "controller": "companyCharge",
+   "fn": "exportSfgl",
+   "argCount": 8,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o",
+    "i",
+    "s",
+    "l",
+    "a"
+   ],
+   "fields": [
+    {
+     "key": "companyName",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "chargeType",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "zt",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "page",
+     "fromArg": 3,
+     "argName": "o"
+    },
+    {
+     "key": "rows",
+     "fromArg": 4,
+     "argName": "i"
+    },
+    {
+     "key": "lastJz",
+     "fromArg": 5,
+     "argName": "s"
+    },
+    {
+     "key": "lastZb",
+     "fromArg": 6,
+     "argName": "l"
+    },
+    {
+     "key": "auditStatus",
+     "fromArg": 7,
+     "argName": "a"
+    }
+   ]
+  },
+  {
+   "name": "deleteMx",
+   "verb": "GET",
+   "controller": "cost",
+   "fn": "deleteCostDetail",
+   "argCount": 2,
+   "args": [
+    "t",
+    "n"
+   ],
+   "fields": [
+    {
+     "key": "pzId",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "costDetailId",
+     "fromArg": null,
+     "argName": "r"
+    },
+    {
+     "key": "costId",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "qyid",
+     "fromArg": null,
+     "argName": "o"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": null,
+     "argName": "i"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": null,
+     "argName": "s"
+    },
+    {
+     "key": "ztdm",
+     "fromArg": null,
+     "argName": "l"
+    }
+   ]
+  },
+  {
+   "name": "deleteMx",
+   "verb": "POST",
+   "controller": "cost",
+   "fn": "deleteCostDetail",
+   "argCount": 7,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o",
+    "i",
+    "s",
+    "l"
+   ],
+   "fields": [
+    {
+     "key": "pzId",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "costDetailId",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "costId",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "qyid",
+     "fromArg": 3,
+     "argName": "o"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 4,
+     "argName": "i"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 5,
+     "argName": "s"
+    },
+    {
+     "key": "ztdm",
+     "fromArg": 6,
+     "argName": "l"
+    }
+   ]
+  },
+  {
+   "name": "deleteSelected",
+   "verb": "GET",
+   "controller": "cost",
+   "fn": "batchDeleteCost",
+   "argCount": 1,
+   "args": [
+    "t"
+   ],
+   "fields": [
+    {
+     "key": "costIdList",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "qyid",
+     "fromArg": null,
+     "argName": "n"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": null,
+     "argName": "r"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": null,
+     "argName": "o"
+    },
+    {
+     "key": "ztdm",
+     "fromArg": null,
+     "argName": "i"
+    }
+   ]
+  },
+  {
+   "name": "deleteSelected",
+   "verb": "POST",
+   "controller": "cost",
+   "fn": "batchDeleteCost",
+   "argCount": 5,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o",
+    "i"
+   ],
+   "fields": [
+    {
+     "key": "costIdList",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "qyid",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 2,
+     "argName": "r"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 3,
+     "argName": "o"
+    },
+    {
+     "key": "ztdm",
+     "fromArg": 4,
+     "argName": "i"
+    }
+   ]
+  },
+  {
+   "name": "saveQy",
+   "verb": "GET",
+   "controller": "common",
+   "fn": "addBillWlqy",
+   "argCount": 10,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o",
+    "i",
+    "s",
+    "l",
+    "a",
+    "c",
+    "u"
+   ],
+   "fields": [
+    {
+     "key": "qyid",
+     "fromArg": 3,
+     "argName": "o"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "wlqymc",
+     "fromArg": 7,
+     "argName": "a"
+    },
+    {
+     "key": "kmDzId",
+     "fromArg": 4,
+     "argName": "i"
+    },
+    {
+     "key": "qylx",
+     "fromArg": 6,
+     "argName": "l"
+    },
+    {
+     "key": "kmRelateType",
+     "fromArg": 5,
+     "argName": "s"
+    },
+    {
+     "key": "parentKmbm",
+     "fromArg": 9,
+     "argName": "u"
+    }
+   ]
+  },
+  {
+   "name": "saveQy",
+   "verb": "POST",
+   "controller": "common",
+   "fn": "addBillWlqy",
+   "argCount": 11,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o",
+    "i",
+    "s",
+    "l",
+    "a",
+    "d",
+    "c",
+    "u"
+   ],
+   "fields": [
+    {
+     "key": "qyid",
+     "fromArg": 3,
+     "argName": "o"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "wlqymc",
+     "fromArg": 7,
+     "argName": "a"
+    },
+    {
+     "key": "kmDzId",
+     "fromArg": 4,
+     "argName": "i"
+    },
+    {
+     "key": "qylx",
+     "fromArg": 6,
+     "argName": "l"
+    },
+    {
+     "key": "kmRelateType",
+     "fromArg": 5,
+     "argName": "s"
+    },
+    {
+     "key": "parentKmbm",
+     "fromArg": 10,
+     "argName": "u"
+    }
+   ]
+  },
+  {
+   "name": "upload",
+   "verb": "GET",
+   "controller": "cost",
+   "fn": "importCost",
+   "argCount": 5,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o",
+    "i"
+   ],
+   "fields": []
+  },
+  {
+   "name": "upload",
+   "verb": "POST",
+   "controller": "cost",
+   "fn": "importCost",
+   "argCount": 5,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o",
+    "i"
+   ],
+   "fields": []
+  },
+  {
+   "name": "checkIsOver",
+   "verb": "GET",
+   "controller": "salary",
+   "fn": "checkIsOver",
+   "argCount": 6,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o",
+    "i",
+    "s"
+   ],
+   "fields": [
+    {
+     "key": "qyid",
+     "fromArg": 3,
+     "argName": "o"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 4,
+     "argName": "i"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 5,
+     "argName": "s"
+    },
+    {
+     "key": "xclxid",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "xctjid",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "zffs",
+     "fromArg": 2,
+     "argName": "r"
+    }
+   ]
+  },
+  {
+   "name": "checkIsOver",
+   "verb": "POST",
+   "controller": "salary",
+   "fn": "checkIsOver",
+   "argCount": 6,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o",
+    "i",
+    "s"
+   ],
+   "fields": [
+    {
+     "key": "qyid",
+     "fromArg": 3,
+     "argName": "o"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 4,
+     "argName": "i"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 5,
+     "argName": "s"
+    },
+    {
+     "key": "xclxid",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "xctjid",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "zffs",
+     "fromArg": 2,
+     "argName": "r"
+    }
+   ]
+  },
+  {
+   "name": "getExpenseList",
+   "verb": "GET",
+   "controller": "cost",
+   "fn": "queryCostTypes",
+   "argCount": 3,
+   "args": [
+    "t",
+    "n",
+    "r"
+   ],
+   "fields": [
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "qyid",
+     "fromArg": null,
+     "argName": "o"
+    },
+    {
+     "key": "sfmj",
+     "fromArg": null,
+     "argName": "i"
+    },
+    {
+     "key": "qdType",
+     "fromArg": null,
+     "argName": "s"
+    },
+    {
+     "key": "plbc",
+     "fromArg": null,
+     "argName": "l"
+    }
+   ]
+  },
+  {
+   "name": "getExpenseList",
+   "verb": "POST",
+   "controller": "cost",
+   "fn": "queryCostTypes",
+   "argCount": 7,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o",
+    "i",
+    "s",
+    "l"
+   ],
+   "fields": [
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "qyid",
+     "fromArg": 3,
+     "argName": "o"
+    },
+    {
+     "key": "sfmj",
+     "fromArg": 4,
+     "argName": "i"
+    },
+    {
+     "key": "qdType",
+     "fromArg": 5,
+     "argName": "s"
+    },
+    {
+     "key": "plbc",
+     "fromArg": 6,
+     "argName": "l"
+    }
+   ]
+  },
+  {
+   "name": "getHdsyFpHlList",
+   "verb": "GET",
+   "controller": "currencyRate",
+   "fn": "selectList",
+   "argCount": 3,
+   "args": [
+    "t",
+    "n",
+    "r"
+   ],
+   "fields": [
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 2,
+     "argName": "r"
+    }
+   ]
+  },
+  {
+   "name": "getHdsyFpHlList",
+   "verb": "POST",
+   "controller": "currencyRate",
+   "fn": "selectList",
+   "argCount": 3,
+   "args": [
+    "t",
+    "n",
+    "r"
+   ],
+   "fields": [
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "kjqj",
+     "fromArg": 2,
+     "argName": "r"
+    }
+   ]
+  },
+  {
+   "name": "removeYwsj",
+   "verb": "POST",
+   "controller": "ywsj",
+   "fn": "deleteByIds",
+   "argCount": 5,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o",
+    "i"
+   ],
+   "fields": [
+    {
+     "key": "idList",
+     "fromArg": 4,
+     "argName": "i"
+    },
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    },
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    }
+   ]
+  },
+  {
+   "name": "getChBomInfo",
+   "verb": "GET",
+   "controller": "stockManage",
+   "fn": "getChInfoByChmcOrChlb",
+   "argCount": 2,
+   "args": [
+    "t",
+    "n"
+   ],
+   "fields": [
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    }
+   ]
+  },
+  {
+   "name": "getChInfoByChmcOrChlb",
+   "verb": "GET",
+   "controller": "stockManage",
+   "fn": "getChInfoByChmcOrChlb",
+   "argCount": 8,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o",
+    "i",
+    "s",
+    "l",
+    "a"
+   ],
+   "fields": [
+    {
+     "key": "kjnd",
+     "fromArg": 1,
+     "argName": "n"
+    },
+    {
+     "key": "ztdm",
+     "fromArg": 0,
+     "argName": "t"
+    }
+   ]
+  },
+  {
+   "name": "removeBank",
+   "verb": "GET",
+   "controller": "bank",
+   "fn": "removeBatch",
+   "argCount": 4,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o"
+   ],
+   "fields": [
+    {
+     "key": "idList",
+     "fromArg": null,
+     "argName": "i"
+    }
+   ]
+  },
+  {
+   "name": "removeBank",
+   "verb": "POST",
+   "controller": "bank",
+   "fn": "removeBatch",
+   "argCount": 5,
+   "args": [
+    "t",
+    "n",
+    "r",
+    "o",
+    "i"
+   ],
+   "fields": [
+    {
+     "key": "idList",
+     "fromArg": 4,
+     "argName": "i"
+    }
+   ]
+  }
+ ],
+ "byController": {
+  "zhangMuHis": [
+   "getAllZtkmHisAndBzInfo"
+  ],
+  "cwcsh": [
+   "addAllZtkm2Cwcsh",
+   "addCwcshFirstLevelKm",
+   "addCwcshFirstLevelKm",
+   "addImportData2MacthOkData",
+   "addImportData2MacthOkData",
+   "cleanCwcshImportData",
+   "cleanCwcshImportData",
+   "confirmLspzData",
+   "confirmMatchZtkmData",
+   "confirmMatchZtkmData",
+   "deleteMatchOkData",
+   "deleteMatchOkData",
+   "doCustomReadExcel",
+   "doCwcshData",
+   "doCwcshKmSetting",
+   "doCwcshKmSetting",
+   "getEnableAsFatherZtkmList",
+   "getZtkmHisCurrentMap",
+   "ignoreMatch",
+   "ignoreMatch",
+   "queryHykmList",
+   "queryMatchOkData",
+   "queryMatchOkData",
+   "queryQyCwcshZt",
+   "queryQyCwcshZt",
+   "selectTempLspzList",
+   "updateQyCwcshZt",
+   "updateQyCwcshZt",
+   "updateQySfwxcsh",
+   "checkAllKmyeIsEqualToWbKmye",
+   "checkAllKmyeIsEqualToWbKmye",
+   "checkKmyeIsEqualToWbKmye",
+   "getKmyeViewData",
+   "getKmyeViewData",
+   "saveCsKmye",
+   "updateXjll"
+  ],
+  "ztQjzt": [
+   "checkHasJz",
+   "checkJzOrQdData",
+   "getZtqjzt",
+   "fjz",
+   "fjz",
+   "getKjndJzInfo"
+  ],
+  "voucherHis": [
+   "updateMatchStatus",
+   "test1",
+   "test1",
+   "deleteLsPz"
+  ],
+  "ztkmWbqy": [
+   "getCwcshFirstKmNotExistsInZtkmList",
+   "getCwcshImportWbList",
+   "getCwcshImportWbList"
+  ],
+  "assetBase": [
+   "getZczjList",
+   "copyAllZclxZjtxToThisQj",
+   "getZcZjztRq"
+  ],
+  "invoiceJx": [
+   "batchPzCheckTaxKmForNotRzAndRz",
+   "batchUpdateInvoiceNotRz",
+   "checkDkComInvoicePzzt",
+   "getAllDkCominvoice",
+   "getRzComInvoiceKm",
+   "getRzComInvoiceKm",
+   "getYwlxList",
+   "getfpsphz",
+   "getfpsphz",
+   "updateCominvoiceDkzt"
+  ],
+  "invoice": [
+   "getOrderInvoice",
+   "deleteCheckComInvoiceChhs",
+   "deleteCheckComInvoiceChhs",
+   "getComInvoiceListForBalance",
+   "getYwlxRuleListInvoice",
+   "checkSfIsExit",
+   "checkSfIsExit",
+   "getFpcjLastDate",
+   "getQdDwmcSupplyDataListInvoice",
+   "copyInvoiceData",
+   "deleteCheckInvoiceChhs",
+   "getForeignCurrencyInvoice",
+   "getForeignCurrencyInvoice",
+   "getInvoiceListForBalance",
+   "getParentDealingsZtkm",
+   "getParentDealingsZtkm",
+   "matchForeignCurrency",
+   "matchForeignCurrency"
+  ],
+  "invoiceCollect": [
+   "startCollectFp",
+   "getCanFpCj",
+   "getCanFpCj",
+   "getFpCjStatus",
+   "getFpCjStatus"
+  ],
+  "zxfjkc": [
+   "getGzZxfjkcZbAllInfoList",
+   "deleteGzZxfjkcZbInfo",
+   "getMxInfoByRyxx",
+   "getGzZxfjkcZbInfoList",
+   "checkHasZxfjkcByZtdm",
+   "saveJxjy",
+   "calGsAndZxfjkcJe",
+   "sendZxfjkcCjTask",
+   "getRyxxForTask"
+  ],
+  "yhdj": [
+   "saveBdtq"
+  ],
+  "habitDict": [
+   "queryListByTypeAndModuleForUse",
+   "queryListHasChildrenByTypeAndModuleForUse"
+  ],
+  "ztkm": [
+   "getAllFzhsList",
+   "getAllFzhsList",
+   "getAllKmList",
+   "getAllKmList",
+   "getAllZtkm2",
+   "getAllZtkmAndBzInfo",
+   "getAllZtkmAndBzInfo",
+   "getDeleteZtkmRemindInfo",
+   "getDeleteZtkmRemindInfo",
+   "getMjkmSjkmList",
+   "getNextKmbm",
+   "getNextKmbm",
+   "getAllGjhdqdm",
+   "getAllMjkm",
+   "getAllMjkm"
+  ],
+  "stockCost": [
+   "getFmjKmList"
+  ],
+  "cost": [
+   "saveUserConfigureZtkm",
+   "getXxDataXmlForGdSb",
+   "getYwlxRuleList",
+   "getQdDwmcSupplyDataList",
+   "saveFpSupplyComplete",
+   "deleteMx",
+   "deleteMx",
+   "deleteSelected",
+   "deleteSelected",
+   "upload",
+   "upload",
+   "getExpenseList",
+   "getExpenseList"
+  ],
+  "bz": [
+   "excuteInvoiceCollect",
+   "getBzHlList",
+   "getBzHlList"
+  ],
+  "invoiceCommon": [
+   "getFpGfList",
+   "getFpGfList"
+  ],
+  "invoiceXx": [
+   "getFwList",
+   "getFwList",
+   "getInvoiceSlSmdzList",
+   "getInvoiceSlSmdzList",
+   "getQyStatus",
+   "getSrlxList",
+   "getSrlxList",
+   "getfpkphz",
+   "getfpkphz"
+  ],
+  "gzKm": [
+   "batchSendSalaryCollectTask",
+   "autoSetZtkm",
+   "autoSetZtkm",
+   "chkCanDelRy",
+   "chkCustomFylxUsed",
+   "deleteCustomFylx",
+   "deleteFylx",
+   "deleteFylx",
+   "getGzmx",
+   "getJtkm",
+   "getJtkm"
+  ],
+  "gzWj": [
+   "batchDelWjgzmx",
+   "batchDelWjgzmx",
+   "checkArea4SocialSecurity",
+   "checkFjmsdExist"
+  ],
+  "gz": [
+   "batchDeleteGz",
+   "batchDeleteGz",
+   "queryByxctjid",
+   "sendGscshTask"
+  ],
+  "salary": [
+   "checkGzForQs",
+   "checkKmtj",
+   "checkKmtj",
+   "checkXcIsExist",
+   "chkRySyncXc",
+   "chkRySyncXc",
+   "getCheckRptStatus",
+   "getCheckRptStatus",
+   "getFuckingPeople",
+   "getFuckingPeople",
+   "updateJzjyYssdl",
+   "updateJzjyYssdl",
+   "checkIsOver",
+   "checkIsOver"
+  ],
+  "ry": [
+   "checkXcExistedByRy",
+   "checkXcExistedByRy",
+   "chkB4QsGzInfo",
+   "chkB4QsGzInfo",
+   "chkCanDelRy",
+   "chkJwRyInfo",
+   "chkJwRyInfo",
+   "deleteNzjmx",
+   "deleteRys",
+   "deleteRys",
+   "selectRyxxx",
+   "selectRyxxx",
+   "selectRyxxxNew",
+   "selectRyxxxNew"
+  ],
+  "gzXctjb": [
+   "chkKmPzCreate",
+   "chkKmPzCreate",
+   "copyXctjb",
+   "copyXctjb",
+   "getGzWjgzmxList",
+   "getGzXcList",
+   "getGzXcList"
+  ],
+  "gzLwbc": [
+   "deleteLwbcmxBatch",
+   "deleteLwbcmxBatch"
+  ],
+  "export": [
+   "deleteXctjb",
+   "exportExcel",
+   "downloadImportPzMBEcxel",
+   "exportExcel"
+  ],
+  "gzGrscjysd": [
+   "getGrscjysdForSh",
+   "getGrscjysdForSh",
+   "getLrzeFromKm"
+  ],
+  "gzSb": [
+   "getGzSbbdViewList",
+   "getGzSbbdViewList",
+   "getGzSbmxInfo",
+   "getGzSbmxInfoPagination",
+   "getGzSbsxmrzList",
+   "getGzSbsxmrzList",
+   "getGzSbsybtViewList",
+   "getGzSbsybtViewList"
+  ],
+  "gzCsh": [
+   "getRyxx",
+   "getRyxx",
+   "getSalaryInitData"
+  ],
+  "voucherAdvance": [
+   "fzPz",
+   "queryNotSelectedKjqjForFzPz"
+  ],
+  "settlement": [
+   "getAllCheckResult",
+   "sfscjzpz1",
+   "validateKqjz"
+  ],
+  "jzjy": [
+   "queryAllFslData",
+   "queryAllFslData",
+   "querySdsfslData",
+   "querySdsfslData",
+   "queryWarningPercent",
+   "queryZzsfslData",
+   "saveSr",
+   "saveSr",
+   "updateFslData",
+   "updateFslData"
+  ],
+  "voucherSort": [
+   "saveWarningPercent",
+   "sortPzList",
+   "sortPzList"
+  ],
+  "bookeeping": [
+   "audit",
+   "batchScpz"
+  ],
+  "zhangMu": [
+   "queryPzsAndFjs"
+  ],
+  "ztZt": [
+   "checkCanSwithKjnd"
+  ],
+  "voucherQmJz": [
+   "deleteQMJZAndNzjzPz",
+   "deleteQMJZAndNzjzPz",
+   "deleteQMJZPz",
+   "scjzpz",
+   "scjzpz"
+  ],
+  "taxCalculation": [
+   "saveSjjtPz",
+   "viewSjjtPz"
+  ],
+  "company": [
+   "setUpisJjkcQy",
+   "sendQyqym",
+   "sendQyqym",
+   "startQy",
+   "startQy",
+   "stopQy",
+   "stopQy"
+  ],
+  "companyCharge": [
+   "sfglExport"
+  ],
+  "common": [
+   "saveQy",
+   "saveQy"
+  ],
+  "currencyRate": [
+   "getHdsyFpHlList",
+   "getHdsyFpHlList"
+  ],
+  "ywsj": [
+   "removeYwsj"
+  ],
+  "stockManage": [
+   "getChBomInfo",
+   "getChInfoByChmcOrChlb"
+  ],
+  "bank": [
+   "removeBank",
+   "removeBank"
+  ]
+ }
+}

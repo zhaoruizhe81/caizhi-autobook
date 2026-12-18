@@ -1,0 +1,19 @@
+{
+  "_comment": "任务底稿模板：cursor 由 czwl-open.sh 注册后回填；period 用 'YYYY-M' 无前导零；steps 为游标序清单，relId 是附件引用",
+  "caseNo": "CJF000",
+  "caseName": "示例科技有限公司",
+  "moduleText": "初级案例",
+  "period": "2023-3",
+  "targetPeriod": "3",
+  "userTaskId": "",
+  "cursor": {
+    "classTaskId": "", "classId": "", "cxzId": "", "caseId": "", "userId": ""
+  },
+  "attach": {},
+  "steps": [
+    {"sort": 1, "name": "财务初始化", "file": "01-初始化.js"},
+    {"sort": 2, "name": "纳税信息", "file": "02-纳税信息.js"}
+  ],
+  "score": {"total": null, "cw": null, "sw": null, "allTime": null},
+  "notes": "分数与过程记录回填处；sbsz=申报白名单表 id 列表"
+}

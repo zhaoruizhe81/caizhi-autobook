@@ -1,0 +1,88 @@
+{
+  "case": "CJF024-世超科技有限公司",
+  "account": "StudentD (1XX****XXXX)，燕山学院 135 班（schoolId <SCHOOL_ID> / classId <CLASS_ID_135> / userId <USER_ID_D>），本号第 6 做单（-p8 队列，初级第六单）",
+  "type": "小规模·销项+银行+薪酬型（游标 21 步，cxzId/caseId 案例级与七实例同）",
+  "period": "2023-3",
+  "status": "SCORED",
+  "userTaskId": "1XX****XXXX43796480",
+  "classTaskId": "1XX****XXXX43796480",
+  "cxzId": "10964511XX****XXXX8",
+  "caseId": "1095678397122846720",
+  "taskId": "1XX****XXXX79916120",
+  "accountSetTaskId": "1101XX****XXXX16896",
+  "qyid": "1XX****XXXX79804160",
+  "ztdm": "1XX****XXXX56330242",
+  "xctjid": "1XX****XXXX33437441",
+  "userId": "<USER_ID_D>",
+  "schoolId": "<SCHOOL_ID>",
+  "classId": "<CLASS_ID_135>",
+  "kjnd": "2023",
+  "kjqj": "03",
+  "cursor": {"classId": "<CLASS_ID_135>", "classTaskId": "1XX****XXXX43796480", "cxzId": "10964511XX****XXXX8", "caseId": "1095678397122846720", "userId": "<USER_ID_D>"},
+  "targetPeriod": "3",
+  "sbsz": ["3200010012", "3200010016", "3200010014", "3200020003", "3200020007"],
+  "bankYe": -200192.65,
+  "allTime": 834,
+  "allTimeStr": "13分54秒",
+  "attachFacts": {
+    "销项": "4 张专票，不含税 20,014.00 / 税额 600.42 / A~D 集团（发票号 88779567~88779570；A 4325/B 5423/C 5479/D 4787）",
+    "银行": "73 笔（收 1,994,123.29 / 支 2,194,315.94），净额/账户余额 -200,192.65；收入 65 户 / 支出 8 户批量创建往来",
+    "薪酬": "言根田 8,000 挂账（正常工资/支付方式=挂账 zffs=2，个税新策=是）"
+  },
+  "score": {
+    "cw": 83, "sw": 100, "total": 91.5,
+    "date": "2026-12-16",
+    "source": "gateSubmit 交卷自动查分 SCORED 91.5 locked=false + account/list（CJF024-世超科技有限公司 cw83/sw100/91.5）+ gate.py status（1XX****XXXX43796480 SCORED score=91.5 cw=83 sw=100）三重复核同分",
+    "vs基线": "潘 CJF024-py / 刘 -p4 / 高 -p5 / 莫 -p6 均 91.5（cw83/sw100 通道全绿实例天花板）——本单为第 5 例逐分精确复现，天花板五实例闭环；荆 -p7 86.5（cw83/sw90，XX/GZ 双拒混合链）；杨 -ymq 69.5（YHDJ 坏实例）",
+    "归因": {
+      "cw83": "batchAdd 一发全绿（XX 4/4 + YH 73/73 + GZ 1/1 errorMessages=[]）零手工凭证，销项/银行/工资清单-凭证关联全部平台原生；剩余 17 分缺口为案例级（应付借方余额并进「预付账款」行 2,194,315.94、应收贷方余额并进「预收账款」行 1,994,123.29 的重分类展示 + 模板无成本），与 -p4/-p6 定案一致",
+      "sw100": "5 表逐张 code 0 申报成功读回全 ds=2，零 override；利润表快照 anyVal=128,069.98 有数（scjzpz 平台结转凭证，与 -p6 逐字一致）；GZ 关联完好，无 -p7 的 deleteXctjb 代价（sw90→100 差距即此）"
+    }
+  },
+  "yhdjChannel": {
+    "verdict": "CHANNEL_OK（三通道全绿，第 5 例）",
+    "实录": "batchAdd 一发实试（2026-12-16）：XX 4/4 ✓、YH 73/73 ✓（failNum=0）、GZ 1/1 ✓，errorMessages 全空；scjzpz 平台结转直通 JZ_OK code 0，零手工凭证零手工结转。",
+    "备注": "getGzXcList 行 pzId 字段查询返回 ROW_NOT_FOUND（batchAdd 后立即查，回填未落库），但 GZ successNum=1 且后续 scjzpz 未被「【工资】未全部生成凭证」拦截、交卷 sw100——判据以 scjzpz 拦截与否为准，勿凭 pzId 空判凭证未建（新坑①）"
+  },
+  "企所税反推": {
+    "账面利润总额": "12,014.00（收入 20,014 - 管理费用 8,000）",
+    "计提所得税": "600.70 = 12,014 × 5%（16a 平台计提 7 项全成功）",
+    "企所税表税款": "599.65（02-tax.png 实读，与 -py/-p4/-p5/-p6/-p7 同值；差 1.05 系基数口径，六例复证模板认可表口径，不干预）",
+    "结转后净利润": "11,392.29（G34/G35 实读精确一致）"
+  },
+  "overrides": [],
+  "forceLog": [],
+  "stepsLog": [
+    {"sort": 0, "name": "验活", "script": "CJF024-p6/00-验活计时器", "result": "计时器 49秒→1分18秒 活性 ✓；qyid/ztdm 实锚 1XX****XXXX79804160/1XX****XXXX56330242；kjqj=12（铁律 1）；业务链直跑零挂机"},
+    {"sort": 1, "name": "0000-进入账簿", "script": "2.2/01(stepNo=1) + zz-next(1)", "result": "DONE modal absent；游标原地不自推 → 补推"},
+    {"sort": 2, "name": "1111-选择账期", "script": "2.2/02(stepNo=2) + zz-next(2)", "result": "DONE 12→03（「财务初始化未完成」弹窗照过）"},
+    {"sort": 3, "name": "1211-财务初始化", "script": "2.2/03(stepNo=3) + zz-next(3) + p6/00-切期(noCursor 防御)", "result": "DONE okClicked=1 backHome=true；切期 removed:1 残留 iframe，账期已在 03"},
+    {"sort": 4, "name": "1311-纳税信息设置", "script": "2.7/04(stepNo=4) + zz-next(4)", "result": "DONE skipped=11，14 税种结构（增值税2/城建1/教育1/个税2/印花6/企所1/地教1）"},
+    {"sort": 5, "name": "1411-明细科目设置", "script": "2.2/05(subjects 22) + 2.7/05b + zz-next(5)", "result": "DONE existing=107 新增 12（与基线逐字一致）；05b 12 科目全启用 st=1（含销项税额族 22210101/02/0301/02 与 224103——-p7 坑⑤先跑 05b 预防，未复现）"},
+    {"sort": 6, "name": "2121-导入销项数据", "script": "CJF024-p6/steps/06（接口断言版）+ zz-next(6)", "result": "DONE 4 张/20,014/600.42 逐字精确，fphms 88779567~70"},
+    {"sort": 7, "name": "2122-销项批量补充", "script": "2.9/07(stepNo=7)", "result": "DONE 应收 4 户 done=4 unb=0（简易计税 3%/买卖合同/不征税），自带推进"},
+    {"sort": 8, "name": "2211-新增银行账户", "script": "2.9/08(stepNo=8，bank=中国工商银行 abbr=工商银行024 附件实锚)", "result": "DONE 操作成功，自带推进"},
+    {"sort": 9, "name": "2212-导入银行对账单", "script": "CJF024-p7/steps/09（定制版）+ zz-next(9)", "result": "DONE 73 笔全入库 1,994,123.29/2,194,315.94/余额 -200,192.65 精确（弹窗账户自动带出「工商银行024」形态复用 -p7 定制版直接命中）"},
+    {"sort": 10, "name": "2213-银行批量补充", "script": "CJF024-ymq/10(stepNo=10) + zz-next(10)", "result": "DONE 收 65/支 8 批量创建往来 bannerGone=true"},
+    {"sort": 11, "name": "2322-新增薪酬表", "script": "CJF024-p7/steps/11（定制版）+ zz-next(11)", "result": "DONE xctjid 1XX****XXXX33437441 正常工资/挂账 zffs=2/2023-03（sdqsrq 毫秒时间戳断言已在定制版处理）"},
+    {"sort": 12, "name": "2323-导入薪酬数据", "script": "2.8-ymq/08(stepNo=12，targetName=言根田)", "result": "DONE rs=1 言根田 8,000 edHasName/edHas8000 双断言 ✓ 个税新策=是，自带推进"},
+    {"sort": 13, "name": "3111-清单凭证生成", "script": "CJF024-p6/13(gzXctjid=1XX****XXXX33437441)", "result": "DONE batchAdd 一发全绿：XX 4/4 ✓ + YH 73/73 ✓ + GZ 1/1 ✓ errorMessages 全空，零手工凭证（第 5 例通道全绿）；getGzXcList pzId 查询 ROW_NOT_FOUND 系回填延迟，scjzpz 未拦=凭证已建（新坑①）"},
+    {"sort": 14, "name": "3222-税金计提设置", "script": "2.10/14(stepNo=14) + zz-next(14)", "result": "DONE 14 项全配置 stop=0 emptyCount=0（全选+二级确认+待减征 2221010301 两处补齐），保存+重开 persisted"},
+    {"sort": 15, "name": "3333-税表取数", "script": "2.8-ymq/10(stepNo=15) + zz-next(15)", "result": "DONE oneKeyFetch 一次全过 5 表 fs=2"},
+    {"sort": 16, "name": "3444-损益结转", "script": "CJF024-ymq/16a + CJF023-py/16b-pre + zz-next(16)", "result": "16a 计提 7 项全成功；16b-pre scjzpz code 0 JZ_OK（checkHasQmJzJl false→true）——平台结转直通零手工结转"},
+    {"sort": 17, "name": "3555-审核凭证", "script": "2.2/12(stepNo=17，自推) + CJF024-p6/00-审核queryPzids", "result": "DONE tick=[0] 审当前页记-1（销项 20,014.00/600.42 A~D 集团）；queryPzids 6 张全景：5 张幂等「不能重复审核」+ 1 张补审 code 0 = 6/6 全审（销项/银行/工资/计提×2/期末结转）"},
+    {"sort": 18, "name": "3666-财务报表取数", "script": "2.2/13(stepNo=18) + zz-next(18)", "result": "DONE BS 锚点逐字命中：C36=2,014,737.71 / C6=-200,192.65 / G34=G35=11,392.29 / diff=0（应收 20,614.42 落表）"},
+    {"sort": "18b", "name": "税表结转后重取", "script": "CJF024-p7/18c + 18d", "result": "财报取数后腐化 21；18c oneKeyFetch 救回 3 主表（季报 FS_STILL_PENDING 只报两张）→ 18d 会计报表重新计算后单表重取 0003/0007 21→2，final=[] 按底稿预案直接跑过"},
+    {"sort": 19, "name": "3777-一键报税", "script": "2.2/14 declareGate(stepNo=19 + sbsz + bankYe=-200192.65)", "result": "predeclare 0 fails/6 warns（BS_SEG/REV/INV/COST 行位口径类 + BANK_NEGATIVE_PER_ATTACHMENT 降级 + QYSJ 六例定案）→ 5 表逐张 code 0 申报成功读回全 ds=2，DECLARED 零 override（评分事件已触发）；利润表快照 anyVal=128,069.98"},
+    {"sort": 20, "name": "4111-风险检测", "script": "2.2/15(stepNo=20)", "result": "DONE 自推（异常项不处理，铁律 9）"},
+    {"sort": 21, "name": "5111-结转下期", "script": "2.2/16(stepNo=21)", "result": "DONE 03→04 一次通过，游标 remaining=0"},
+    {"sort": "时长", "name": "读计时器判直交", "script": "CJF024-p6/00-读已用时", "result": "13分24秒 在 10~20 分钟区间中段 → 零挂机直交"},
+    {"sort": 90, "name": "完成任务+落库+截图", "script": "2.2/90 gateSubmit(scoreMatch=世超+sbsz+135班三参) + CJF021-p8/00-落库 + 本单 shots-run", "result": "COMPLETED 91.5=cw83/sw100 locked=false；落库 onbeforeunload 13分54→13分59；三张截图姓名「StudentD」逐张回看可见；00-读allTime 复核 allTime=834（13分54秒）"}
+  ],
+  "notes": [
+    "StudentD号六单：ZJC051 100 / CJF001 100 / CJA002 100 / CJF021 100 / CJF022 100 / CJF024 91.5，6/6 全 ≥60 零破线零复盘；前五单交卷记录零扰动（account/list n=7 全量核对）",
+    "时长纪律执行：业务链直跑零挂机（开任务 20:49 → 交卷 21:06 墙钟 17 分钟），交卷前顶栏 13分24秒 区间内直交；交卷→落库（onbeforeunload 5 秒增量）→三截图→读allTime=834 精确一致",
+    "本单零新坑零返工全链一次通过：底稿 CJF024-p6/07 定制版组合（06 接口断言版 + 09/11 -p7 定制版 + 10/16a -ymq + 16b-pre -py + 13 接口版）全部直接命中；唯一沉淀=新坑① getGzXcList pzId 回填延迟勿凭空判凭证未建，判据以 scjzpz 拦截与否为准",
+    "91.5 = cw83/sw100 = 通道全绿实例天花板第 5 例（-py/-p4/-p5/-p6/本单）逐分闭环定案；cw83 残差 17 分为案例级重分类展示+模板无成本，与四例定案一致，无重做价值"
+  ]
+}

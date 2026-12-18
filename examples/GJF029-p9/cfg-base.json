@@ -1,0 +1,14 @@
+{
+  "userTaskId": "1XX****XXXX65215744",
+  "kjnd": "2023",
+  "targetPeriod": "3",
+  "cursor": {
+    "classId": "<CLASS_ID_246>",
+    "classTaskId": "1XX****XXXX65215744",
+    "cxzId": "1096451XX****XXXX92",
+    "caseId": "1095682744573468672",
+    "userId": "<USER_ID_E>"
+  },
+  "sbsz": ["3200010012", "3200010016", "3200010014", "3200020003", "3200020007"],
+  "bankYe": 479391.82
+}

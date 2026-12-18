@@ -1,0 +1,15 @@
+{
+ "userTaskId": "1XX****XXXX85401600",
+ "targetPeriod": "6",
+ "period": "2023-6",
+ "scoreMatch": "百汇",
+ "sbsz": ["3200010001", "3200010016", "3200010014", "3200020003", "3200020007"],
+ "bankYe": 8913.60,
+ "cursor": {
+  "classId": "<CLASS_ID_135>",
+  "classTaskId": "1XX****XXXX85401600",
+  "cxzId": "10964541XX****XXXX6",
+  "caseId": "1095731XX****XXXX64",
+  "userId": "<USER_ID_A>"
+ }
+}

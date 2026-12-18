@@ -1,0 +1,15 @@
+// 益永-p6 / 00 只读探针：account/list 读 益永 行（StudentC号燕山 1+5 班三参显式）。
+async page => {
+  const stu = page.context().pages().filter(p => p.url().includes('student.caizhiweilai.com')).pop() || page;
+  const row = await stu.evaluate(async () => {
+    const tk = localStorage.accessToken || '';
+    const r = await fetch('/api/class/rel/user/classes/student/account/list', {
+      method: 'POST', credentials: 'include',
+      headers: { 'Content-Type': 'application/json', accessToken: tk },
+      body: JSON.stringify({ size: 200, page: 1, name: '', userId: '<USER_ID_E>', schoolId: '<SCHOOL_ID>', classId: '<CLASS_ID_246>' }),
+    }).then(x => x.json());
+    const rows = (r.result || {}).data || [];
+    return rows.find(x => /益永/.test(x.caseName || '')) || null;
+  });
+  return JSON.stringify({ caseName: row && row.caseName, cw: row && row.cwScore, sw: row && row.swScore, total: row && row.cwSwScore, allTime: row && row.allTime, allTimeStr: row && row.allTimeStr });
+}
